@@ -1,0 +1,3 @@
+20. DETERMINISTIC FRAME RENDERER — MANDATORY
+Gunakan t=frame/fps. Set seluruh kamera, objek, shader, partikel, cahaya dan VFX dari t atau cache deterministik. Jangan screen-record viewport. Render offscreen melalui vtkRenderWindow, vtkWindowToImageFilter (buffer sesuai kebutuhan, Modified/Update yang tepat), konversi RGB ke ndarray, periksa orientasi vertikal. Render 1.800 frame untuk 60s 30 FPS, 3.600 untuk 60 FPS. Encode frame sequence atau stream rawvideo ke FFmpeg. Pastikan tiap frame unik sesuai motion; periksa hasil seek beberapa timestamp. Jangan gunakan wall clock untuk state animasi. Jangan mengklaim resolusi native jika di-upscale.
+

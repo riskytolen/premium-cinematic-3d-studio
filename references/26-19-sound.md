@@ -1,0 +1,3 @@
+19. SOUND DESIGN & POST PRODUCTION
+Gunakan musik original/berlisensi dan SFX relevan: rumble, whoosh, impact, riser, ambience, mesin, air, footsteps. Sinkron dengan gerakan kamera dan objek. Prioritaskan VO, ducking musik, EQ/high-pass bila perlu, compression, limiter, loudness normalization sekitar -14 LUFS dan true peak sekitar -1 dBTP jika cocok. Pastikan tidak clipping. Gunakan compositing FFmpeg; color grading, bloom, vignette atau motion blur hanya bila perlu dan benar-benar tersedia. Motion blur jangan merusak detail. Jangan menambahkan semua efek sekaligus. Simpan track terpisah bila memungkinkan.
+

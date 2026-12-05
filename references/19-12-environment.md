@@ -1,0 +1,3 @@
+12. ENVIRONMENT DETAIL & TEXTURE
+Buat kontur medan, batu, pasir, jalan dan trotoar dengan detail yang proporsional. Arsitektur: fasad, atap, talang, ridge, jendela, trim, pintu, fondasi, pagar dan variasi warna/ukuran. Vegetasi: kanopi organik, ranting, daun atau frond palem melengkung; hindari hanya kerucut. Tambahkan secondary motion berupa goyangan daun, bayangan, arus, atau objek kecil sesuai cerita. Gunakan procedural terrain dan tekstur dengan noise multiskala yang tidak terlihat sebagai pola repetitif. Bangunan dan pepohonan jangan terlalu seragam. Hindari batas dunia terlihat sebagai ujung mesh di horizon. Buat background cukup luas, pakai LOD dan haze bila diperlukan.
+

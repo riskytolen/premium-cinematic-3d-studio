@@ -1,0 +1,58 @@
+{
+  "architecture": "6.2.1",
+  "policy": "6.2",
+  "active_motion": "6.1",
+  "reference_reconstruction": "PASS",
+  "reference_slices": 54,
+  "source_bytes": 165372,
+  "frontmatter": "PASS (YAML parsed)",
+  "script_syntax": "PASS",
+  "theme_tests": {
+    "cara kerja mesin diesel": true,
+    "proses kerja ginjal": true,
+    "pembuatan terowongan bawah laut": true,
+    "tsunami": true,
+    "promosi parfum": true,
+    "karakter berjalan": true,
+    "xyz": true
+  },
+  "archive_verifier": "PASS",
+  "manifest_member_checks": 393,
+  "archives_checked": 9,
+  "missing_archive_negative_test": "PASS",
+  "existing_video_qc": {
+    "checks": {
+      "resolution": true,
+      "fps": true,
+      "frames": true,
+      "video_duration": true,
+      "codec": true,
+      "pixel_format": true,
+      "audio": true,
+      "decode": true
+    },
+    "status": "TECHNICAL_PASS",
+    "limitations": "Does not establish native capture, frame uniqueness, constant PTS, audio sync or visual parity. G/H gates still required."
+  },
+  "preflight": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "modules": {
+      "vtk": true,
+      "numpy": true,
+      "scipy": true,
+      "PIL": true
+    },
+    "executables": {
+      "ffmpeg": "/usr/bin/ffmpeg",
+      "ffprobe": "/usr/bin/ffprobe"
+    },
+    "note": "Presence only; run VTK offscreen smoke and benchmark reproduction next."
+  },
+  "limitations": [
+    "No new VTK rendering or reproduction in this conversion.",
+    "V6.2 motion validation pending.",
+    "No installation test on Hermes, Codex or ChatGPT.",
+    "Extraction command not integration-tested in this run.",
+    "Historical archive without root manifest verified by parent hash only."
+  ]
+}

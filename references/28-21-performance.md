@@ -1,0 +1,3 @@
+21. PERFORMANCE & ROBUSTNESS
+Gunakan geometry/material reuse, merged mesh atau glyph instancing, contiguous NumPy arrays, in-place updates, cached terrain/texture, LOD, efisiensi shader, batasi partikel, selective postprocessing. Uji kualitas dan waktu render pada target resolusi. Jika full HD terlalu berat, optimalkan lalu render per segmen; gunakan native 720x1280 hanya jika perlu dan sebut resolusi sebenarnya. Jangan mengganti animasi dengan slideshow. Simpan manifest frame/shot dan opsi resolusi/fps untuk reproducibility. Jangan menyimpan jutaan file frame jika direct encoding stabil dan diperlukan. Periksa proses FFmpeg return code, error log, integritas hasil.
+

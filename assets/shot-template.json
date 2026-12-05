@@ -1,0 +1,18 @@
+{
+  "template_only": true,
+  "id": "shot-01",
+  "start_frame": 0,
+  "end_frame_exclusive": 90,
+  "narration": "",
+  "objects": [],
+  "primary_motion": "",
+  "physical_assumptions": "",
+  "camera": {
+    "position_keys": [],
+    "focal_keys": [],
+    "fov_keys": []
+  },
+  "vfx": [],
+  "highlight_cues": [],
+  "qc_evidence": []
+}

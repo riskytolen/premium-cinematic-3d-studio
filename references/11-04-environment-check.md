@@ -1,0 +1,4 @@
+04. ENVIRONMENT VALIDATION & SKILL DISCOVERY
+Temukan dan baca skill yang relevan: Python/VTK, camera, motion graphics, shader, simulasi, compositing, audio, video. Jangan mencantumkan nama skill tanpa benar-benar menerapkannya.
+Periksa versi Python dan VTK, NumPy, SciPy, FFmpeg, FFprobe, codec, ruang disk, backend OpenGL dan kapasitas komputasi. Lakukan smoke test offscreen dengan satu mesh PBR, shader kecil, pencahayaan dan capture frame. Periksa vtkRenderWindow.ReportCapabilities() atau kelas render window aktual; jangan menyamakan EGL dengan GPU hardware. Gunakan EGL/OSMesa/headless bila didukung. Periksa ketersediaan modul ray tracing vtkRenderingRayTracing/OSPRay; hanya aktifkan dan klaim jika benar-benar berhasil merender frame uji. Jangan memasang dependency secara sembarangan. Jika VTK gagal diinstal atau render gagal, jelaskan kendala dan berikan source project yang dapat digunakan; jangan diam-diam beralih ke engine lain.
+

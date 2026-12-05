@@ -1,0 +1,4 @@
+08. MATERIALS & PHYSICALLY BASED RENDERING
+Prioritaskan vtkProperty.SetInterpolationToPBR(), SetMetallic(), SetRoughness(), SetColor(), serta tekstur dan parameter PBR yang didukung versi aktual. Gunakan tekstur base color/albedo, normal, ORM, emissive jika tersedia dan sesuai mapper/actor API. Periksa color space sRGB untuk albedo dan linear untuk data map, normal dan HDR. Atur UV dengan benar. Gunakan variasi roughness dan detail mikro. Jangan jadikan semua benda plastik.
+Logam: pantulan sesuai roughness; kaca: refleksi, transmission/refraction jika didukung atau pendekatan shader yang dijelaskan; beton/batu: pori, relief dan variasi alami; kayu: serat; organik: smooth shading dan pendekatan subsurface bila tersedia; air: shader khusus, detail permukaan, kedalaman dan busa. Jangan mengklaim PBR transmission, ray-traced reflection, refraction, caustics atau subsurface scattering jika hanya warna atau aproksimasi.
+

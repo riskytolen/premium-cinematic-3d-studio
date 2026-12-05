@@ -1,0 +1,458 @@
+{
+  "architecture_version": "6.2.1",
+  "policy_version": "6.2",
+  "active_motion": "6.1",
+  "candidate": "6.2 STILL_PILOT / MOTION_VALIDATION_PENDING",
+  "required_archives": [
+    {
+      "name": "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+      "bytes": 243141894,
+      "sha256": "1b4b63d51645eb94be2544d53e205552624ed733e15492638783947ef34c2c5b"
+    },
+    {
+      "name": "V6.2_High_Contrast_Production_Addon.zip",
+      "bytes": 32986320,
+      "sha256": "1a1c3d7b4a22f24b1f488b8937572d2b773ffec6952133abfd282297d81c6f46"
+    }
+  ],
+  "catalog": [
+    {
+      "chain": [
+        "V6.0_Latest_Benchmark_Lock_Production_Pack.zip"
+      ],
+      "policy": "6.0",
+      "active": "6.0",
+      "verified_members": 69,
+      "manifest": {
+        "policy_version": "6.0",
+        "active_benchmark": "6.0",
+        "minimum_quality": "V6.0 production and audio-timed direction + retained V5.9 mechanical, V5.8 VFX, V5.7 cross-theme and V5.6 dam anchor; no downgrade",
+        "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+        "references": {
+          "full": "benchmark_v60/V60_Gotthard_ElevenLabs.mp4",
+          "critical": "benchmark_v60/V60_Critical_Sequence.mp4",
+          "source": "benchmark_v60/source/studio60.py",
+          "checker": "benchmark_v60/source/check60.py",
+          "qc": "benchmark_v60/QC_V60.json",
+          "prior_suite": "historical/V5.9_Latest_Benchmark_Lock_Production_Pack.zip"
+        },
+        "render": {
+          "width": 1080,
+          "height": 1920,
+          "fps": 30,
+          "duration": 60,
+          "new_native_frames": 394,
+          "retained_native_frames": 1406
+        },
+        "speed_policy": "Quality First; no speed-driven simplification; OSPRay off"
+      },
+      "python_sources": [
+        "benchmark_v60/source/assemble60.py",
+        "benchmark_v60/source/studio60.py",
+        "benchmark_v60/source/tunnel.py",
+        "benchmark_v60/source/check60.py",
+        "benchmark_v60/source/dam_base.py",
+        "benchmark_v60/source/camera_path.py",
+        "benchmark_v60/source/director59.py"
+      ],
+      "videos": [
+        "benchmark_v60/V60_Gotthard_ElevenLabs.mp4",
+        "benchmark_v60/V60_Critical_Sequence.mp4"
+      ]
+    },
+    {
+      "chain": [
+        "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.9_Latest_Benchmark_Lock_Production_Pack.zip"
+      ],
+      "policy": "5.9",
+      "active": "5.9",
+      "verified_members": 44,
+      "manifest": {
+        "policy_version": "5.9",
+        "active_benchmark": "5.9",
+        "minimum_quality": "V5.9 diesel director + retained V5.8 diesel, V5.7 suite, V5.6 dam anchor; no downgrade",
+        "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+        "reference": {
+          "video": "benchmark_v59/V59_Diesel_Benchmark.mp4",
+          "captioned": "benchmark_v59/V59_Diesel_Phases.mp4",
+          "storyboard": "benchmark_v59/Storyboard_V59.jpg",
+          "comparison": "benchmark_v59/Comparison_V59.jpg",
+          "source": "benchmark_v59/diesel59.py",
+          "director": "benchmark_v59/director59.py",
+          "qc": "benchmark_v59/QC_V59.json",
+          "checker": "benchmark_v59/check59.py",
+          "prior_suite": "historical/V5.8_Latest_Benchmark_Lock_Production_Pack.zip"
+        },
+        "render": {
+          "native_width": 1080,
+          "native_height": 1920,
+          "fps": 30,
+          "frames": 360
+        },
+        "speed_policy": "Quality First, OSPRay off"
+      },
+      "python_sources": [
+        "benchmark_v59/diesel59.py",
+        "benchmark_v59/diesel58.py",
+        "benchmark_v59/motor_geometry.py",
+        "benchmark_v59/camera57.py",
+        "benchmark_v59/director59.py",
+        "benchmark_v59/check59.py"
+      ],
+      "videos": [
+        "benchmark_v59/V59_Diesel_Benchmark.mp4",
+        "benchmark_v59/V59_Diesel_Phases.mp4"
+      ]
+    },
+    {
+      "chain": [
+        "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.8_Latest_Benchmark_Lock_Production_Pack.zip"
+      ],
+      "policy": "5.8",
+      "active": "5.8",
+      "verified_members": 41,
+      "manifest": {
+        "policy_version": "5.8",
+        "active_benchmark": "5.8",
+        "minimum_quality": "V5.8 diesel + retained full V5.7 suite and V5.6 dam anchor, applicable quality dimensions; no downgrade",
+        "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+        "reference": {
+          "new_video": "benchmark_v58/V58_Diesel_Benchmark.mp4",
+          "captioned_video": "benchmark_v58/V58_Diesel_Phases.mp4",
+          "storyboard": "benchmark_v58/Storyboard_V58.jpg",
+          "comparison": "benchmark_v58/Comparison_V58.jpg",
+          "source": "benchmark_v58/diesel58.py",
+          "qc": "benchmark_v58/QC_V58.json",
+          "reproduction": "benchmark_v58/Reproduction_V58.json",
+          "checker": "benchmark_v58/reproduce58.py",
+          "prior_suite": "historical/V5.7_Latest_Benchmark_Lock_Production_Pack.zip"
+        },
+        "render": {
+          "native_width": 1080,
+          "native_height": 1920,
+          "fps": 30,
+          "new_frames": 180
+        },
+        "speed_policy": "Quality First; do not downgrade for speed; OSPRay disabled"
+      },
+      "python_sources": [
+        "benchmark_v58/diesel58.py",
+        "benchmark_v58/motor_geometry.py",
+        "benchmark_v58/camera57.py",
+        "benchmark_v58/check58.py",
+        "benchmark_v58/reproduce58.py",
+        "benchmark_v58/finalize58.py"
+      ],
+      "videos": [
+        "benchmark_v58/V58_Diesel_Benchmark.mp4",
+        "benchmark_v58/V58_Diesel_Phases.mp4"
+      ]
+    },
+    {
+      "chain": [
+        "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.7_Latest_Benchmark_Lock_Production_Pack.zip"
+      ],
+      "policy": "5.7",
+      "active": "5.7",
+      "verified_members": 105,
+      "manifest": {
+        "policy_version": "5.7",
+        "active_benchmark": "5.7",
+        "minimum_quality": "5.7 reference suite + retained V5.6 dam anchor; no downgrade",
+        "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+        "reference": {
+          "new_video": "V57_Cross_Theme_Benchmark.mp4",
+          "combined_video": "V57_Reference_Reel.mp4",
+          "dam_anchor": "benchmark_v56/V56_Dam_Benchmark.mp4",
+          "qc": "QC_V57.json",
+          "reproduction": "Reproduction_V57.json",
+          "checker": "check_reference57.py",
+          "technical_check": "finalize57.py",
+          "storyboard": "Storyboard_V57.jpg",
+          "source": [
+            "profiles57.py",
+            "camera57.py",
+            "render57.py",
+            "scenes/",
+            "benchmark_v56/"
+          ]
+        },
+        "render": {
+          "native_width": 1080,
+          "native_height": 1920,
+          "fps": 30,
+          "new_frames": 240,
+          "anchor_frames": 180,
+          "reel_frames": 420
+        },
+        "promotion_rule": "New actually tested suite must preserve previous anchors; production visual parity remains a hard gate; failed features cannot be declared PASS."
+      },
+      "python_sources": [
+        "profiles57.py",
+        "camera57.py",
+        "render57.py",
+        "finalize57.py",
+        "check_reference57.py",
+        "scenes/new49.py",
+        "scenes/V45/character45.py",
+        "scenes/V46/rocket46.py",
+        "scenes/V43/heart43.py",
+        "scenes/V44/volcano44.py",
+        "scenes/V48/camera48.py",
+        "scenes/V48/base.py",
+        "scenes/V48/production.py",
+        "scenes/V48/render41.py",
+        "scenes/V48/geometry42.py",
+        "benchmark_v56/dam_physics.py",
+        "benchmark_v56/dam_light.py",
+        "benchmark_v56/dam_transition.py",
+        "benchmark_v56/check_reference.py",
+        "benchmark_v56/dam_base.py",
+        "benchmark_v56/camera_path.py"
+      ],
+      "videos": [
+        "V57_Cross_Theme_Benchmark.mp4",
+        "V57_Reference_Reel.mp4",
+        "benchmark_v56/V56_Dam_Benchmark.mp4",
+        "results/architecture_030.mp4",
+        "results/anatomy_000.mp4",
+        "results/anatomy_030.mp4",
+        "results/architecture_000.mp4",
+        "results/product_030.mp4",
+        "results/mechanical_030.mp4",
+        "results/product_000.mp4",
+        "results/mechanical_000.mp4"
+      ]
+    },
+    {
+      "chain": [
+        "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.6_Latest_Benchmark_Lock_Production_Pack.zip"
+      ],
+      "policy": "5.6",
+      "active": "5.6",
+      "verified_members": 24,
+      "manifest": {
+        "policy_version": "5.6",
+        "active_benchmark": "5.6",
+        "minimum_quality": "5.6",
+        "status": "required_reference_user_directive",
+        "historical_anti_regression": [
+          "5.5",
+          "5.5.1",
+          "5.4",
+          "5.4.1"
+        ],
+        "reference": {
+          "video": "benchmark_v56/V56_Dam_Benchmark.mp4",
+          "source": [
+            "benchmark_v56/dam_base.py",
+            "benchmark_v56/dam_physics.py",
+            "benchmark_v56/dam_light.py",
+            "benchmark_v56/dam_transition.py",
+            "benchmark_v56/camera_path.py"
+          ],
+          "qc": "benchmark_v56/QC.txt",
+          "checker": "benchmark_v56/check_reference.py",
+          "frames": [
+            "benchmark_v56/frame_030.jpg",
+            "benchmark_v56/frame_090.jpg",
+            "benchmark_v56/frame_150.jpg"
+          ],
+          "comparison": "benchmark_v56/Comparison_V56.jpg",
+          "storyboard": "benchmark_v56/Storyboard_V56.jpg",
+          "metrics": "benchmark_v56/metrics.json"
+        },
+        "render": {
+          "native_width": 1080,
+          "native_height": 1920,
+          "fps": 30,
+          "frames": 180
+        },
+        "promotion_rule": "Latest actually tested reference replaces active floor explicitly; retain previous capabilities. No promotion for failed or unverified tests.",
+        "fallback_rule": "No older benchmark as final acceptance target; alternatives require visual parity with active benchmark.",
+        "quality_status": "Technical PASS; new theme visual parity and user visual approval not established."
+      },
+      "python_sources": [
+        "benchmark_v56/dam_base.py",
+        "benchmark_v56/dam_physics.py",
+        "benchmark_v56/dam_light.py",
+        "benchmark_v56/dam_transition.py",
+        "benchmark_v56/camera_path.py",
+        "benchmark_v56/check_reference.py"
+      ],
+      "videos": [
+        "benchmark_v56/V56_Dam_Benchmark.mp4"
+      ]
+    },
+    {
+      "chain": [
+        "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.6_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.5.1_Latest_Benchmark_Lock_Production_Pack.zip"
+      ],
+      "policy": "5.5.1",
+      "active": "5.5",
+      "verified_members": 22,
+      "manifest": {
+        "policy_version": "5.5.1",
+        "active_benchmark": "5.5",
+        "minimum_quality": "5.5",
+        "status": "required_reference_user_directive",
+        "historical_anti_regression": [
+          "5.4",
+          "5.4.1"
+        ],
+        "reference": {
+          "video": "benchmark_v55/V55_Dam_Benchmark.mp4",
+          "source": [
+            "benchmark_v55/dam_base.py",
+            "benchmark_v55/dam_physics.py",
+            "benchmark_v55/dam_light.py"
+          ],
+          "qc": "benchmark_v55/QC.txt",
+          "checker": "benchmark_v55/check_reference.py",
+          "frames": [
+            "benchmark_v55/frame_030.jpg",
+            "benchmark_v55/frame_090.jpg",
+            "benchmark_v55/frame_150.jpg"
+          ],
+          "comparison": "benchmark_v55/Comparison_V55.jpg",
+          "storyboard": "benchmark_v55/Storyboard_V55.jpg"
+        },
+        "render": {
+          "native_width": 1080,
+          "native_height": 1920,
+          "fps": 30,
+          "frames": 180
+        },
+        "promotion_rule": "Latest actual tested reference replaces active floor explicitly; retain earlier capabilities and record regressions. No promotion for policy-only versions, failed tests, or unverified assets.",
+        "fallback_rule": "No older benchmark as final acceptance target; alternatives require visual parity with active benchmark.",
+        "quality_status": "Reference designated as floor; universal parity and new theme visual approval not established."
+      },
+      "python_sources": [
+        "benchmark_v55/dam_base.py",
+        "benchmark_v55/dam_physics.py",
+        "benchmark_v55/dam_light.py",
+        "benchmark_v55/check_reference.py"
+      ],
+      "videos": [
+        "benchmark_v55/V55_Dam_Benchmark.mp4"
+      ]
+    },
+    {
+      "chain": [
+        "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.6_Latest_Benchmark_Lock_Production_Pack.zip",
+        "historical/V5.5.1_Latest_Benchmark_Lock_Production_Pack.zip",
+        "V5.4.1_Benchmark_Lock_Production_Pack.zip"
+      ],
+      "policy": null,
+      "active": null,
+      "verified_members": 0,
+      "manifest": {},
+      "python_sources": [
+        "V54_Benchmark_Lock/benchmark/dam_physics.py",
+        "V54_Benchmark_Lock/benchmark/check_reference.py",
+        "V54_Benchmark_Lock/benchmark/dam_base.py"
+      ],
+      "videos": [
+        "V54_Benchmark_Lock/benchmark/V54_Dam_Benchmark.mp4"
+      ]
+    },
+    {
+      "chain": [
+        "V6.2_High_Contrast_Production_Addon.zip"
+      ],
+      "policy": "6.2",
+      "active": "6.1",
+      "verified_members": 26,
+      "manifest": {
+        "policy_version": "6.2",
+        "active_benchmark": "6.1",
+        "active_motion_reference": "prior/V6.1_Narrative_Highlight_Production_Addon.zip :: benchmark_v61/V61_Narrative_Highlight.mp4",
+        "candidate_status": "STILL_PILOT / MOTION_VALIDATION_PENDING",
+        "mandatory_additional_visual_reference": "benchmark_v62/Comparison_V62.jpg",
+        "prior_addon_sha256": "ceb6ec7c0775741717e98b31c22a3a1fcf37f817c3c551f49c082f10fd068365",
+        "required_separate_pack": "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+        "required_separate_pack_sha256": "1b4b63d51645eb94be2544d53e205552624ed733e15492638783947ef34c2c5b",
+        "source": "benchmark_v62/highlight62.py",
+        "qc": "benchmark_v62/QC_V62.json",
+        "cue_map": "benchmark_v62/Highlight_Cues_V62.json",
+        "quality": "No speed-driven reductions; native Full HD; VTK OpenGL; OSPRay disabled"
+      },
+      "python_sources": [
+        "benchmark_v62/highlight62.py",
+        "benchmark_v62/test62.py"
+      ],
+      "videos": []
+    },
+    {
+      "chain": [
+        "V6.2_High_Contrast_Production_Addon.zip",
+        "prior/V6.1_Narrative_Highlight_Production_Addon.zip"
+      ],
+      "policy": "6.1",
+      "active": "6.1",
+      "verified_members": 62,
+      "manifest": {
+        "policy_version": "6.1",
+        "active_benchmark": "6.1",
+        "minimum_quality": "V6.1 narrative object highlight + retained V6.0 60s production, V5.9 mechanical, V5.8 VFX, V5.7 cross-theme and V5.6 dam anchors; no downgrade",
+        "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+        "reference": "benchmark_v61/V61_Narrative_Highlight.mp4",
+        "prior_suite": "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+        "source": "benchmark_v61/gotthard/source/highlight61.py",
+        "demo": "benchmark_v61/gotthard/source/demo61.py",
+        "qc": "benchmark_v61/QC_V61.json",
+        "cue_map": "benchmark_v61/Highlight_Cues.json",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "new_native_frames": 394,
+        "duration": 13.133333333333333,
+        "highlight_mode": "PBR material tint; actual audio timing; manually mapped semantic registry",
+        "speed_policy": "Quality First; no speed-driven simplification; OSPRay off",
+        "prior_suite_sha256": "1b4b63d51645eb94be2544d53e205552624ed733e15492638783947ef34c2c5b",
+        "distribution": "addon; requires separate V6.0 pack for cumulative references"
+      },
+      "python_sources": [
+        "benchmark_v61/diesel_highlight_test.py",
+        "benchmark_v61/highlight61.py",
+        "benchmark_v61/diesel59.py",
+        "benchmark_v61/diesel58.py",
+        "benchmark_v61/motor_geometry.py",
+        "benchmark_v61/camera57.py",
+        "benchmark_v61/director59.py",
+        "benchmark_v61/finish61.py",
+        "benchmark_v61/gotthard/source/director59.py",
+        "benchmark_v61/gotthard/source/demo61.py",
+        "benchmark_v61/gotthard/source/check60.py",
+        "benchmark_v61/gotthard/source/dam_base.py",
+        "benchmark_v61/gotthard/source/studio60.py",
+        "benchmark_v61/gotthard/source/highlight61.py",
+        "benchmark_v61/gotthard/source/camera_path.py",
+        "benchmark_v61/gotthard/source/tunnel.py",
+        "benchmark_v61/gotthard/source/assemble60.py"
+      ],
+      "videos": [
+        "benchmark_v61/V61_Narrative_Highlight.mp4"
+      ]
+    }
+  ]
+}

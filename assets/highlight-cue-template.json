@@ -1,0 +1,19 @@
+{
+  "template_only": true,
+  "id": "cue-01",
+  "phrase": "",
+  "target_id": "",
+  "source_audio_start_s": null,
+  "source_audio_end_s": null,
+  "tempo": 1,
+  "start_frame": null,
+  "end_frame_exclusive": null,
+  "palette": null,
+  "outline_px": 3,
+  "halo_sigma_px": 7,
+  "dimming": 0.2,
+  "camera_target": "",
+  "priority": 1,
+  "occlusion_plan": "",
+  "qc_evidence": []
+}

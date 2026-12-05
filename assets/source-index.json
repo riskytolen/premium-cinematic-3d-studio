@@ -1,0 +1,331 @@
+{
+  "source_filename": "Master_Prompt_V6.2_High_Contrast_Narrative_Highlight.txt",
+  "source_sha256": "41e495ccd170096c26ec9e46dc7327ab9198154b61cba586b51d8bd8b0096a8f",
+  "parts": [
+    {
+      "path": "references/00-00-v62-contract.md",
+      "start_line": 1,
+      "end_line": 28,
+      "sha256": "b8d823986567158329373c25f36f9fd05783092361f0fe087428ef0387f6d3b7"
+    },
+    {
+      "path": "references/01-01-v61-highlight.md",
+      "start_line": 29,
+      "end_line": 47,
+      "sha256": "b8e33d350c134f2f5f08910256b13fbbb5af08ab5644929fac4c43420a5e0383"
+    },
+    {
+      "path": "references/02-02-v60-production.md",
+      "start_line": 48,
+      "end_line": 62,
+      "sha256": "8e4e4a8c3edf1da031268ae82e1d1652a04c2fbe0802243cfc1fc93449e1931b"
+    },
+    {
+      "path": "references/03-03-v59-director.md",
+      "start_line": 63,
+      "end_line": 77,
+      "sha256": "621d2d17e1c51cfd68c0abe93e90527e182588e579ad5677e970e2977b9f1fca"
+    },
+    {
+      "path": "references/04-04-v58-vfx.md",
+      "start_line": 78,
+      "end_line": 91,
+      "sha256": "0f5587ac3128bd8a72b612c230c7c3d7c54a7a401aa71404445f8408c9608997"
+    },
+    {
+      "path": "references/05-05-v57-cross-theme.md",
+      "start_line": 92,
+      "end_line": 110,
+      "sha256": "36c2897fb41485cade20c7c64ab0b6de3240976225da12b03ae95891245849f3"
+    },
+    {
+      "path": "references/06-06-v56-quality-gates.md",
+      "start_line": 111,
+      "end_line": 181,
+      "sha256": "8a87c101539e8996a23b9c1f1d122b053ec0eac01729d725d33792c7ff189d1c"
+    },
+    {
+      "path": "references/07-07-core-intro.md",
+      "start_line": 182,
+      "end_line": 186,
+      "sha256": "bdfaffea6d02e02384ce0b6445b949e88eabb90dbd376e38f3fb15c7395ba5e6"
+    },
+    {
+      "path": "references/08-01-role.md",
+      "start_line": 187,
+      "end_line": 190,
+      "sha256": "60291b0459d8e4ed3e2b5f4b414ce62255a7fcd1d655af750ffe3c851d33775f"
+    },
+    {
+      "path": "references/09-02-defaults.md",
+      "start_line": 191,
+      "end_line": 194,
+      "sha256": "85e81f0fcc06eeada68044d45e068af6ace6b172b22922c12ef25c88837980ce"
+    },
+    {
+      "path": "references/10-03-engine.md",
+      "start_line": 195,
+      "end_line": 197,
+      "sha256": "9bcdb213d8363bd5fc9c420a81cacdfd3de4b8b9906c339868f6281758235efa"
+    },
+    {
+      "path": "references/11-04-environment-check.md",
+      "start_line": 198,
+      "end_line": 201,
+      "sha256": "3e57a9ebfc056ad81f42a8fcde64e1101ebc3b0413b6479b7edd43edde98dede"
+    },
+    {
+      "path": "references/12-05-research.md",
+      "start_line": 202,
+      "end_line": 204,
+      "sha256": "54f1c73587d7dae8653527d85b2438fd6e32617019d51bb758f55c320851e2f5"
+    },
+    {
+      "path": "references/13-06-art-direction.md",
+      "start_line": 205,
+      "end_line": 208,
+      "sha256": "72fb94a34d75eaad43b066320b39cbdb0dfcec7e65c32b556919b91ac9a43d46"
+    },
+    {
+      "path": "references/14-07-geometry.md",
+      "start_line": 209,
+      "end_line": 213,
+      "sha256": "5f9456a503b74c0d1be6072f1fdeffbf1e485caa890f5f9dab88507356167161"
+    },
+    {
+      "path": "references/15-08-materials.md",
+      "start_line": 214,
+      "end_line": 217,
+      "sha256": "7fc83b42eb2eb7d1e2e90d84ab6e46a0ccf0de9444f3dd82d73367bf125107f0"
+    },
+    {
+      "path": "references/16-09-lighting.md",
+      "start_line": 218,
+      "end_line": 221,
+      "sha256": "da8b96f45badbd5afdac4f054c5198ac7f75000aa63a58bcd0aeaad63cb48a10"
+    },
+    {
+      "path": "references/17-10-shaders.md",
+      "start_line": 222,
+      "end_line": 225,
+      "sha256": "962b795ca09127039eddaf335fc180258c0273c9552f52a5e0e4cc475c5c334a"
+    },
+    {
+      "path": "references/18-11-physics.md",
+      "start_line": 226,
+      "end_line": 231,
+      "sha256": "9e1876e650b5cbebaedc17f976f13e6488baae1483a022f07633aee67728159a"
+    },
+    {
+      "path": "references/19-12-environment.md",
+      "start_line": 232,
+      "end_line": 234,
+      "sha256": "ce4e6d09fd88d532c103d693585ca5209be7f23fc97b7466867b63bab83d2ec5"
+    },
+    {
+      "path": "references/20-13-camera.md",
+      "start_line": 235,
+      "end_line": 238,
+      "sha256": "0cb6cce51414493c34e45e441455d36786a0afb8d8e99ad6a478423e6375c7d1"
+    },
+    {
+      "path": "references/21-14-cutaway.md",
+      "start_line": 239,
+      "end_line": 241,
+      "sha256": "0cd69dbe2c8a627bd722727f4ea7f63416d58d16a08ee7066274cb741b2e25fd"
+    },
+    {
+      "path": "references/22-15-vfx.md",
+      "start_line": 242,
+      "end_line": 244,
+      "sha256": "bf8b567a33bd209cb766426838624144cd29cd29b058f22394783f604824942a"
+    },
+    {
+      "path": "references/23-16-storyboard.md",
+      "start_line": 245,
+      "end_line": 247,
+      "sha256": "f4aec023fd2315e8546f7b359d6dc2a037b9260992e6f3f8b0d305e7cfb798bd"
+    },
+    {
+      "path": "references/24-17-elevenlabs.md",
+      "start_line": 248,
+      "end_line": 250,
+      "sha256": "151543980b49df75b1a29cb5d02d7d8469d11b482d4151a97b613f004d90d627"
+    },
+    {
+      "path": "references/25-18-subtitles.md",
+      "start_line": 251,
+      "end_line": 253,
+      "sha256": "cd7ed1e3d7af310efd1e203395bac09216dc55fa11d4f1ba6a0cb3c84fb22cb4"
+    },
+    {
+      "path": "references/26-19-sound.md",
+      "start_line": 254,
+      "end_line": 256,
+      "sha256": "167cc20b73f84534c435c0ba5c18f1816c981bb0c2e57d3f8c2ff6b56ab4b44d"
+    },
+    {
+      "path": "references/27-20-deterministic-render.md",
+      "start_line": 257,
+      "end_line": 259,
+      "sha256": "cc7fe0d6177c6635a023938d6edc99262360ce3830f135e5d38e88d6ac89ab83"
+    },
+    {
+      "path": "references/28-21-performance.md",
+      "start_line": 260,
+      "end_line": 262,
+      "sha256": "8e01d6d1b5117835201619e4767b8e70c97c0dfdb156ed1b884903f7cd5403dc"
+    },
+    {
+      "path": "references/29-22-quality-gates.md",
+      "start_line": 263,
+      "end_line": 265,
+      "sha256": "24890ee40cd53e0be08640326b1befac0d919220937ec47dd8710754b364b538"
+    },
+    {
+      "path": "references/30-23-workflow.md",
+      "start_line": 266,
+      "end_line": 268,
+      "sha256": "177ab72e65eb900b26e86cc4a2d181fd1f4c61c30f0aa3945de3f2f919c93553"
+    },
+    {
+      "path": "references/31-24-project-structure.md",
+      "start_line": 269,
+      "end_line": 271,
+      "sha256": "1a46422c49e01f2f5458e53d36477e26d1a8ad29f84b898bc97d3b6ebb46b5c6"
+    },
+    {
+      "path": "references/32-25-export-qc.md",
+      "start_line": 272,
+      "end_line": 275,
+      "sha256": "6daa34bd90af10ea271fe8a2694d220d97926e42dde60a7272330ee21cd90f96"
+    },
+    {
+      "path": "references/33-26-deliverables.md",
+      "start_line": 276,
+      "end_line": 278,
+      "sha256": "2bf1424265482383a64fc98be8a4e9af72591b19999b74d4ccb2dea91fcf84d4"
+    },
+    {
+      "path": "references/34-27-execution.md",
+      "start_line": 279,
+      "end_line": 283,
+      "sha256": "c27b8243bd8ee7708b7578c96119642f81e452e308782bbac9c33b639efe7d2b"
+    },
+    {
+      "path": "references/35-28-v4-opengl.md",
+      "start_line": 284,
+      "end_line": 296,
+      "sha256": "6c0c6316fe00edee6d73464eb5f199cb729e4c5fdf0a16075c1344adb7b60e78"
+    },
+    {
+      "path": "references/36-29-v41-materials.md",
+      "start_line": 297,
+      "end_line": 304,
+      "sha256": "1cc166a4839a363aa0531abe9606d0c8e5dda55cfdd2b322bbc82f1da01378d3"
+    },
+    {
+      "path": "references/37-30-v42-geometry.md",
+      "start_line": 305,
+      "end_line": 313,
+      "sha256": "fa87effa1fc12e9e9c5e332f6f99b0e435bbd5d13dbc1ec775d16431f592fab5"
+    },
+    {
+      "path": "references/38-31-v43-anatomy.md",
+      "start_line": 314,
+      "end_line": 323,
+      "sha256": "60ec4c6af6b1d0aac6e5d79370b4fd5116de35f5fbbc4f6051cf96bc39354b54"
+    },
+    {
+      "path": "references/39-32-v44-fluid.md",
+      "start_line": 324,
+      "end_line": 334,
+      "sha256": "bc2fa298bf7844d0cfc3c36dcabc69ddb74213f125db332c39711b315d480cc3"
+    },
+    {
+      "path": "references/40-33-v45-character.md",
+      "start_line": 335,
+      "end_line": 344,
+      "sha256": "feebc232431de276e4b7f5b90b6887089e65a5a9f7dfafbb76d371f3f45cb1b9"
+    },
+    {
+      "path": "references/41-34-v46-shaders.md",
+      "start_line": 345,
+      "end_line": 354,
+      "sha256": "23ecb3f8d0998f976298db87dd5b1c0cf693230a1f5852c4c89ed3e292ea1f6e"
+    },
+    {
+      "path": "references/42-35-v47-checkpoints.md",
+      "start_line": 355,
+      "end_line": 363,
+      "sha256": "fbbc726ca6b10fc17afca797813573737aa87be8b967e8b54ea970e3097541a6"
+    },
+    {
+      "path": "references/43-36-v48-camera.md",
+      "start_line": 364,
+      "end_line": 372,
+      "sha256": "6ff8035e66d6d572b4db885ca51579aaf62bd0665e91e981183a3b04a8db96e4"
+    },
+    {
+      "path": "references/44-37-v49-integration.md",
+      "start_line": 373,
+      "end_line": 382,
+      "sha256": "2863f04658387a94ff13d8c1a9303126551647e071ce4f89d3b8542a10fd1fed"
+    },
+    {
+      "path": "references/45-38-v50-universal.md",
+      "start_line": 383,
+      "end_line": 394,
+      "sha256": "e150f9b20b23492b40d1df74a7d3a17d1eb686589c13c0ef617c586b4e6b3b48"
+    },
+    {
+      "path": "references/46-39-v51-motion-first.md",
+      "start_line": 395,
+      "end_line": 403,
+      "sha256": "31343bd808657e52cedf74e43edeef78dd6caa097fa306c48411344d2d8baed5"
+    },
+    {
+      "path": "references/47-40-v52-full-hd.md",
+      "start_line": 404,
+      "end_line": 413,
+      "sha256": "79dfa325cd69d3dc10ab91ca64a3581c917f9441d988552656f937e8f155f704"
+    },
+    {
+      "path": "references/48-41-v53-detail.md",
+      "start_line": 414,
+      "end_line": 423,
+      "sha256": "db4bacd08c6377a35a9f8bef5874cb4612170135051aa9c7d47f15156164ff43"
+    },
+    {
+      "path": "references/49-42-v54-physics.md",
+      "start_line": 424,
+      "end_line": 433,
+      "sha256": "c62f6f74013d84cdccaec73be8f068a2614e2a7ce229aba17f508025b930c5a7"
+    },
+    {
+      "path": "references/50-43-benchmark-lock.md",
+      "start_line": 434,
+      "end_line": 437,
+      "sha256": "e1a81b416b5cdc3e56ffd51ab154dab234509e59e7f94da00f6d38e71540e4a6"
+    },
+    {
+      "path": "references/51-44-v55-lighting.md",
+      "start_line": 438,
+      "end_line": 445,
+      "sha256": "e1e3ac984d387055b80a8673ca7b05ab3a86dbdf0c932a8f0858a00476b0a873"
+    },
+    {
+      "path": "references/52-45-v551-lock.md",
+      "start_line": 446,
+      "end_line": 449,
+      "sha256": "f065eb893c4bd0e88f2bba6dcf5875a70e676c2610eea283673bfe2b9be64b38"
+    },
+    {
+      "path": "references/53-46-v56-transitions.md",
+      "start_line": 450,
+      "end_line": 455,
+      "sha256": "863ba460232ad735443badd9a1d217e9e312f39f7e8509f934e35ccc4433a50f"
+    }
+  ],
+  "note": "Concatenate in listed order to reconstruct normalized UTF-8 source; older rules subordinate to first V6.2 contract."
+}

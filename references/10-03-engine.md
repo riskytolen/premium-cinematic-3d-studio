@@ -1,0 +1,3 @@
+03. MANDATORY ENGINE & TOOL STACK
+Core: Python, VTK (vtkRenderingOpenGL2, vtkRenderer, vtkRenderWindow, vtkCamera, vtkPolyDataMapper, vtkActor, vtkProperty, vtkShaderProperty), NumPy; SciPy bila relevan. PyVista opsional sebagai helper, bukan pengganti kemampuan native VTK. Gunakan vtkmodules jika menguntungkan. Gunakan FFmpeg/FFprobe untuk penggabungan media, encoding, pemeriksaan. Gunakan ElevenLabs untuk voice-over bila tersedia. Pillow/OpenCV untuk tekstur, preview dan post-processing bila diperlukan. Gunakan aset mesh OBJ/STL/GLTF/GLB yang kompatibel, dengan lisensi yang sesuai. Blender boleh menjadi alat modeling atau baking aset saja apabila tersedia. Pilih library berdasarkan kebutuhan; jangan mengklaim menggunakannya bila belum berjalan.
+

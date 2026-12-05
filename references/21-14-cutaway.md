@@ -1,0 +1,3 @@
+14. ADVANCED EXPLAINER VISUALS
+Gunakan cutaway dan cross-section dengan vtkPlane dan clipping pipeline; vtkClipPolyData dan cap/geometry penutup bila perlu; vtkCutter untuk irisan; exploded view, x-ray/transparency dengan depth peeling jika kompatibel, wireframe reveal, layer reveal, scan sweep dan volume rendering. Saat membahas internal, kamera masuk ke detail, scan mengungkap lapisan, objek internal benar-benar bergerak, lalu berpindah fokus. Efek scan harus berfungsi secara naratif. Hindari lubang mesh terbuka yang tidak disengaja atau artefak transparansi. Gunakan label sesaat hanya bila penting; simpan layer teks terpisah.
+
