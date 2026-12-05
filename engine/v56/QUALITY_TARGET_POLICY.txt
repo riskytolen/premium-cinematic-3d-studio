@@ -1,0 +1,1 @@
+V5.6 is mandatory quality reference. Earlier benchmark is historical only. New themes must pass relevant pilot comparison, not match dam geometry or numeric metrics. No upscale or simplification to meet duration.

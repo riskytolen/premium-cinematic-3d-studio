@@ -1,0 +1,26 @@
+{
+  "samples": [
+    {
+      "frame": 21,
+      "psnr_db": 43.37947170532766,
+      "pass": true
+    },
+    {
+      "frame": 190,
+      "psnr_db": 41.57763236933646,
+      "pass": true
+    },
+    {
+      "frame": 252,
+      "psnr_db": 43.31328172039379,
+      "pass": true
+    }
+  ],
+  "seek_exact": true,
+  "object_only_mae": 6.152233600616455,
+  "camera_only_mae": 44.9227409362793,
+  "reveal_only_mae": 9.449861526489258,
+  "hidden_casing_at_exit_mae": 0.0,
+  "scope": "Pixel difference diagnoses motion only. Reproduction threshold 30 dB for same-scene JPEG, not visual parity. Exit comparison at same time with hidden actors enabled.",
+  "technical_pass": true
+}

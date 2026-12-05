@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:01,500
+1. HISAP — udara masuk
+
+2
+00:00:01,500 --> 00:00:02,850
+2. KOMPRESI — udara dimampatkan
+
+3
+00:00:02,850 --> 00:00:03,350
+Injeksi solar — penyalaan kompresi
+
+4
+00:00:03,350 --> 00:00:04,500
+3. USAHA — piston terdorong
+
+5
+00:00:04,500 --> 00:00:06,000
+4. BUANG — gas keluar

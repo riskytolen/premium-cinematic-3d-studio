@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:01,850
+PENAMPANG MESIN DIESEL
+
+2
+00:00:01,850 --> 00:00:03,000
+HISAP — Udara masuk
+
+3
+00:00:03,000 --> 00:00:05,500
+KOMPRESI — Udara dimampatkan
+
+4
+00:00:05,500 --> 00:00:06,300
+Injeksi bahan bakar
+
+5
+00:00:06,300 --> 00:00:07,450
+USAHA — Pembakaran
+
+6
+00:00:07,450 --> 00:00:09,000
+Piston menggerakkan poros engkol
+
+7
+00:00:09,000 --> 00:00:12,000
+BUANG — Gas keluar

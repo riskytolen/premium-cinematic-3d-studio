@@ -1,0 +1,2 @@
+# V5.6 dam benchmark
+Python, VTK 9.6.2, NumPy, SciPy, Pillow, FFmpeg/FFprobe. Run `python check_reference.py` from this directory. Render a segment: `python dam_transition.py render 0 30`; then repeat 30 60 etc to 180 and use `ffmpeg -f concat -safe 0 -i concat.txt -c copy V56_Dam_Benchmark.mp4`. Original V5.5 geometry/physics/lighting retained, new camera path applied before water shading. Source code illustrates a fictional dam. Read QC and metrics.

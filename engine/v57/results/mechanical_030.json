@@ -1,0 +1,15 @@
+{
+  "theme": "mechanical",
+  "start": 30,
+  "count": 30,
+  "native": [
+    1080,
+    1920
+  ],
+  "seek_exact": true,
+  "seconds_including_diagnostics_decode": 13.798607613000058,
+  "backend": "vtkEGLRenderWindow",
+  "ssao": true,
+  "ibl": true,
+  "sha256": "6aa21b7d3480d75ae4e8e38f57b9e6f1fc46440e94bbee02e38404d5c2fba209"
+}

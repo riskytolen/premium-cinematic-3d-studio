@@ -1,0 +1,24 @@
+{
+  "policy_version": "5.9",
+  "active_benchmark": "5.9",
+  "minimum_quality": "V5.9 diesel director + retained V5.8 diesel, V5.7 suite, V5.6 dam anchor; no downgrade",
+  "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+  "reference": {
+    "video": "benchmark_v59/V59_Diesel_Benchmark.mp4",
+    "captioned": "benchmark_v59/V59_Diesel_Phases.mp4",
+    "storyboard": "benchmark_v59/Storyboard_V59.jpg",
+    "comparison": "benchmark_v59/Comparison_V59.jpg",
+    "source": "benchmark_v59/diesel59.py",
+    "director": "benchmark_v59/director59.py",
+    "qc": "benchmark_v59/QC_V59.json",
+    "checker": "benchmark_v59/check59.py",
+    "prior_suite": "historical/V5.8_Latest_Benchmark_Lock_Production_Pack.zip"
+  },
+  "render": {
+    "native_width": 1080,
+    "native_height": 1920,
+    "fps": 30,
+    "frames": 360
+  },
+  "speed_policy": "Quality First, OSPRay off"
+}

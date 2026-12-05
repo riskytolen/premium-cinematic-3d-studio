@@ -1,0 +1,39 @@
+1
+00:00:00,064 --> 00:00:01,515
+Kepala pemotong berputar,
+
+2
+00:00:01,515 --> 00:00:02,687
+menekan cakram baja
+
+3
+00:00:02,687 --> 00:00:04,241
+ke permukaan batuan keras.
+
+4
+00:00:04,310 --> 00:00:05,847
+Tekanan tinggi memecahkan batu
+
+5
+00:00:05,847 --> 00:00:07,165
+menjadi kepingan kecil,
+
+6
+00:00:07,212 --> 00:00:08,443
+bukan melelehkannya.
+
+7
+00:00:08,544 --> 00:00:09,985
+Sepatu gripper menahan mesin
+
+8
+00:00:09,985 --> 00:00:10,754
+pada dinding.
+
+9
+00:00:10,769 --> 00:00:12,080
+Silinder hidrolik mendorong
+
+10
+00:00:12,080 --> 00:00:13,133
+kepala bor maju.

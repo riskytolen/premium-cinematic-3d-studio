@@ -1,0 +1,122 @@
+[
+  {
+    "shot": 1,
+    "phase": "Alpen",
+    "start_frame": 0,
+    "end_frame": 162,
+    "start": 0.0,
+    "end": 5.4,
+    "source_timeline_start": 0,
+    "source_timeline_end": 5
+  },
+  {
+    "shot": 2,
+    "phase": "Jalur",
+    "start_frame": 162,
+    "end_frame": 351,
+    "start": 5.4,
+    "end": 11.7,
+    "source_timeline_start": 5,
+    "source_timeline_end": 10
+  },
+  {
+    "shot": 3,
+    "phase": "TBM",
+    "start_frame": 351,
+    "end_frame": 504,
+    "start": 11.7,
+    "end": 16.8,
+    "source_timeline_start": 10,
+    "source_timeline_end": 15
+  },
+  {
+    "shot": 4,
+    "phase": "Cutterhead",
+    "start_frame": 504,
+    "end_frame": 631,
+    "start": 16.8,
+    "end": 21.033333333333335,
+    "source_timeline_start": 15,
+    "source_timeline_end": 20
+  },
+  {
+    "shot": 5,
+    "phase": "Disc cutters",
+    "start_frame": 631,
+    "end_frame": 757,
+    "start": 21.033333333333335,
+    "end": 25.233333333333334,
+    "source_timeline_start": 20,
+    "source_timeline_end": 25
+  },
+  {
+    "shot": 6,
+    "phase": "Gripper",
+    "start_frame": 757,
+    "end_frame": 898,
+    "start": 25.233333333333334,
+    "end": 29.933333333333334,
+    "source_timeline_start": 25,
+    "source_timeline_end": 30
+  },
+  {
+    "shot": 7,
+    "phase": "Conveyor",
+    "start_frame": 898,
+    "end_frame": 1038,
+    "start": 29.933333333333334,
+    "end": 34.6,
+    "source_timeline_start": 30,
+    "source_timeline_end": 35
+  },
+  {
+    "shot": 8,
+    "phase": "Rock support",
+    "start_frame": 1038,
+    "end_frame": 1224,
+    "start": 34.6,
+    "end": 40.8,
+    "source_timeline_start": 35,
+    "source_timeline_end": 40
+  },
+  {
+    "shot": 9,
+    "phase": "Formwork",
+    "start_frame": 1224,
+    "end_frame": 1351,
+    "start": 40.8,
+    "end": 45.03333333333333,
+    "source_timeline_start": 40,
+    "source_timeline_end": 45
+  },
+  {
+    "shot": 10,
+    "phase": "Track",
+    "start_frame": 1351,
+    "end_frame": 1487,
+    "start": 45.03333333333333,
+    "end": 49.56666666666667,
+    "source_timeline_start": 45,
+    "source_timeline_end": 50
+  },
+  {
+    "shot": 11,
+    "phase": "Opening",
+    "start_frame": 1487,
+    "end_frame": 1686,
+    "start": 49.56666666666667,
+    "end": 56.2,
+    "source_timeline_start": 50,
+    "source_timeline_end": 55
+  },
+  {
+    "shot": 12,
+    "phase": "Train",
+    "start_frame": 1686,
+    "end_frame": 1800,
+    "start": 56.2,
+    "end": 60.0,
+    "source_timeline_start": 55,
+    "source_timeline_end": 60
+  }
+]

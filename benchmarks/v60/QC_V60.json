@@ -1,0 +1,300 @@
+{
+  "version": "6.0",
+  "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+  "benchmark_active": "V6.0 integration + V5.9 diesel + V5.8/V5.7/V5.6 retained anchors",
+  "render": {
+    "native": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "duration": 60,
+    "frames": 1800,
+    "new_native_frames": 394,
+    "unique_new_raw_frames": 394,
+    "retained_native_frames": 1406,
+    "unique_decoded_clean_frames": 1800,
+    "render_encoding_seconds_new_segments": 140.78,
+    "upscale": false
+  },
+  "director": {
+    "timeline": {
+      "frames": 1800,
+      "duration": 60.0,
+      "phrases": 34,
+      "shots": 12,
+      "tempo": 1.0801632666666667,
+      "contiguous": true,
+      "cue_source": "existing ElevenLabs phrase timings, not new speech generation"
+    },
+    "seek_exact": true,
+    "vfx_on_off_mae": 1.1242457628250122,
+    "camera_max_position_delta_per_frame": 0.7331798856423742,
+    "camera_internal_hard_cuts": 0,
+    "camera_keys": 10,
+    "geometry_input_pieces": 999,
+    "new_fragment_slots": 300,
+    "new_dust_slots": 360,
+    "phase_cues": [
+      {
+        "time": 16.8,
+        "position": [
+          16,
+          -19,
+          4.0
+        ],
+        "focus": [
+          1,
+          0,
+          0.2
+        ],
+        "fov": 42
+      },
+      {
+        "time": 16.86411727017317,
+        "position": [
+          16,
+          -20,
+          4.5
+        ],
+        "focus": [
+          1,
+          0,
+          0.1
+        ],
+        "fov": 41
+      },
+      {
+        "time": 18.31482388866029,
+        "position": [
+          14,
+          -15,
+          2.7
+        ],
+        "focus": [
+          1.6,
+          0.0,
+          0.1
+        ],
+        "fov": 40
+      },
+      {
+        "time": 19.486868929505654,
+        "position": [
+          13,
+          -12,
+          2.4
+        ],
+        "focus": [
+          2.2,
+          0.8,
+          0.25
+        ],
+        "fov": 38
+      },
+      {
+        "time": 21.109771738827874,
+        "position": [
+          12.8,
+          -11,
+          2.0
+        ],
+        "focus": [
+          2.6,
+          0.8,
+          0.15
+        ],
+        "fov": 37
+      },
+      {
+        "time": 22.646576452732546,
+        "position": [
+          12,
+          -10.8,
+          1.2
+        ],
+        "focus": [
+          3.2,
+          1.35,
+          -0.3
+        ],
+        "fov": 37
+      },
+      {
+        "time": 24.012110761774345,
+        "position": [
+          12,
+          -13,
+          2.1
+        ],
+        "focus": [
+          2.9,
+          0.3,
+          -0.15
+        ],
+        "fov": 40
+      },
+      {
+        "time": 25.344316775815805,
+        "position": [
+          10,
+          -18,
+          4.0
+        ],
+        "focus": [
+          -1.8,
+          0,
+          -0.2
+        ],
+        "fov": 42
+      },
+      {
+        "time": 27.568980467088647,
+        "position": [
+          3.5,
+          -17,
+          5.0
+        ],
+        "focus": [
+          -3.2,
+          0,
+          -0.15
+        ],
+        "fov": 40
+      },
+      {
+        "time": 29.9333333333,
+        "position": [
+          -2,
+          -16,
+          5
+        ],
+        "focus": [
+          -3.5,
+          0,
+          -0.3
+        ],
+        "fov": 39
+      }
+    ]
+  },
+  "previous_reproduction": {
+    "samples": [
+      {
+        "frame": 21,
+        "psnr_db": 43.37947170532766,
+        "pass": true
+      },
+      {
+        "frame": 190,
+        "psnr_db": 41.57763236933646,
+        "pass": true
+      },
+      {
+        "frame": 252,
+        "psnr_db": 43.31328172039379,
+        "pass": true
+      }
+    ],
+    "seek_exact": true,
+    "object_only_mae": 6.152233600616455,
+    "camera_only_mae": 44.9227409362793,
+    "reveal_only_mae": 9.449861526489258,
+    "hidden_casing_at_exit_mae": 0.0,
+    "scope": "Pixel difference diagnoses motion only. Reproduction threshold 30 dB for same-scene JPEG, not visual parity. Exit comparison at same time with hidden actors enabled.",
+    "technical_pass": true
+  },
+  "integrity": {
+    "checked": 44,
+    "mismatches": [],
+    "pack_sha256": "f68f4ca630fcb8402a9934893fb9508a5c60050e7d8dfb73be0c268686e53720"
+  },
+  "audio": {
+    "source": "previous user-uploaded ElevenLabs Teguh voice, existing mix with SFX",
+    "sample_rate": 48000,
+    "duration": 60,
+    "tempo": 1.0801632666666667,
+    "subtitle_phrases": 34,
+    "new_generation": false
+  },
+  "outputs": {
+    "V60_Gotthard_Clean.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "avg_frame_rate": "30/1",
+          "duration": "60.000000",
+          "nb_frames": "1800"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "avg_frame_rate": "0/0",
+          "duration": "60.000000",
+          "nb_frames": "2814"
+        }
+      ],
+      "bytes": 54079527,
+      "sha256": "1eb9b445330ab9e7bbd4d96d16307591a9e5d138b5ffdcc2235e44803fb68c98",
+      "full_decode": "PASS"
+    },
+    "V60_Gotthard_ElevenLabs.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "avg_frame_rate": "30/1",
+          "duration": "60.000000",
+          "nb_frames": "1800"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "avg_frame_rate": "0/0",
+          "duration": "60.000000",
+          "nb_frames": "2814"
+        }
+      ],
+      "bytes": 52030699,
+      "sha256": "4cc2b314f8a57557167180e54822925691e11b7115d781c230ab28b3d1d7d40b",
+      "full_decode": "PASS"
+    }
+  },
+  "limitations": [
+    "Three shots re-rendered (frames 504\u2013897 inclusive), nine retained from V5.6 original 60s production, not entirely new V6 production.",
+    "Camera key positions authored manually; timestamp binding semi-automatic, not autonomous scene generator.",
+    "Contact dust/rock trajectories are deterministic visual approximations, not validated fracture simulation.",
+    "Mountain and tunnel geometry stylized, one bore shown schematically in longitudinal cutaway, not original Gotthard CAD.",
+    "Editorial cuts elsewhere; camera continuity only measured within upgraded sequence.",
+    "Comparison uses same global timestamps but different camera framing and additional VFX; subjective visual parity across themes not established.",
+    "No OSPRay, motion blur or ray tracing."
+  ],
+  "reproduction_v60": {
+    "samples": [
+      {
+        "frame": 567,
+        "psnr_db": 43.45737925326812,
+        "pass": true
+      },
+      {
+        "frame": 694,
+        "psnr_db": 43.594128960358496,
+        "pass": true
+      },
+      {
+        "frame": 820,
+        "psnr_db": 45.9500399143964,
+        "pass": true
+      }
+    ],
+    "seek_exact": true,
+    "technical_pass": true,
+    "scope": "identical scene reproduction against JPEG, not general visual quality"
+  },
+  "captioned_pts_max_error_seconds": 3.3333333604446125e-07,
+  "captioned_pts_uniform": true,
+  "assemble_script": "Portable assembly wrapper supplied; equivalent commands used in production, wrapper itself not executed end-to-end."
+}

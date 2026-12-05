@@ -1,0 +1,15 @@
+{
+  "theme": "anatomy",
+  "start": 30,
+  "count": 30,
+  "native": [
+    1080,
+    1920
+  ],
+  "seek_exact": true,
+  "seconds_including_diagnostics_decode": 7.256380979999449,
+  "backend": "vtkEGLRenderWindow",
+  "ssao": true,
+  "ibl": true,
+  "sha256": "f517029a8a1977dd2c8552d448016b501e4d88400548749e85850b956d3571cb"
+}

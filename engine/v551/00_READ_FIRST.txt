@@ -1,0 +1,9 @@
+V5.5.1 LATEST BENCHMARK LOCK — MULAI DI SINI
+Target kualitas minimum WAJIB: benchmark V5.5 (video dan source aktual).
+V5.5.1 adalah revisi kebijakan, tidak ada video benchmark grafis baru.
+1. Baca BENCHMARK_ACTIVE.json dan Master_Prompt_V5.5.1_Latest_Benchmark_Lock.txt.
+2. Verifikasi integritas: sha256sum -c SHA256SUMS.txt (atau ekuivalen Python).
+3. Salin benchmark_v55 ke working directory; jalankan OPENBLAS_NUM_THREADS=1 python check_reference.py dari folder tersebut. Bandingkan render dan MP4 aktual, bukan hanya angka.
+4. Arsip V5.4.1 berisi modul lintas tema dan referensi historis untuk anti-regresi. Instruksi dan QC historisnya tidak mengubah target aktif. QC.txt V5.5 disimpan sebagai catatan uji asli; kebijakan target terbaru mengatasi saran floor lama di dalamnya.
+5. Jalankan G0–G6. Jika hasil di bawah V5.5, revisi atau tandai REVIEW_REQUIRED/BLOCKED. Tidak boleh downgrade final ke standar lama.
+6. Pada versi pengembangan berikutnya, ganti benchmark aktif secara eksplisit setelah pengujian aktual selesai dan tervalidasi; pertahankan seluruh kemampuan lama yang relevan. Jangan promosikan uji gagal atau revisi teks saja.

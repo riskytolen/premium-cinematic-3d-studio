@@ -1,0 +1,553 @@
+{
+  "version": "5.7",
+  "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+  "reference_suite": {
+    "dam": "V5.6 unchanged, reproduced 3 samples",
+    "new": "V5.7 4 x 2-second clips"
+  },
+  "reference_reproduction": {
+    "scope": "Frozen V5.6 dam reference only; 30 dB is a diagnostic tolerance against saved JPEG, not a universal quality metric. Different hardware may require manual review.",
+    "checks": {
+      "native_capture": true,
+      "static_input_pieces": true,
+      "seek_identical": true,
+      "cfl": true,
+      "mass_residual": true,
+      "nonnegative_depth": true,
+      "reference_clip": true,
+      "reference_jpeg_similarity": true
+    },
+    "frames": [
+      {
+        "frame": 30,
+        "psnr_db_vs_saved_jpeg": 43.758,
+        "mae_rgb": 0.956
+      },
+      {
+        "frame": 90,
+        "psnr_db_vs_saved_jpeg": 44.302,
+        "mae_rgb": 0.822
+      },
+      {
+        "frame": 150,
+        "psnr_db_vs_saved_jpeg": 43.543,
+        "mae_rgb": 0.969
+      }
+    ],
+    "physics": {
+      "model": "conservative 1D upwind transport, prescribed effective gravity acceleration; not CFD",
+      "dx": 0.08499999999999999,
+      "dt": 0.0033333333333333335,
+      "max_CFL": 0.42913906642417343,
+      "velocity_start": 1.6,
+      "velocity_end": 10.94304619381642,
+      "inflow_per_width": [
+        1.27522666666666,
+        5.770412266666531,
+        0.7789013333333252
+      ],
+      "outflow_per_width": [
+        0.6354371221340471,
+        3.9406141217340527,
+        0.2677284323327691
+      ],
+      "storage_per_width": [
+        0.6397895445326173,
+        1.8297981449325984,
+        0.5111729010005642
+      ],
+      "max_mass_residual_per_width": 1.2012613126444194e-13,
+      "minimum_depth": 0.0,
+      "central_arrival_s_at_q_gt_0.02": 2.086666666666667
+    },
+    "reference_video": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "6.000000",
+      "nb_read_frames": "180"
+    },
+    "vtk_version": "9.6.2",
+    "result": "PASS"
+  },
+  "new_clip": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "8.000000",
+    "nb_read_frames": "240",
+    "unique_frames": 240,
+    "sha256": "410922f44c6650480f29fe12dcb99e7dd36a32bb8be9833a754883eab8b04807"
+  },
+  "reference_reel": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "14.000000",
+    "nb_read_frames": "420",
+    "unique_frames": 420,
+    "sha256": "953a73ac0b4683a89e110330a8e87b2cf85b4a2021b47ddc430350d9f9bb3de8"
+  },
+  "themes": {
+    "mechanical": {
+      "segments": [
+        {
+          "theme": "mechanical",
+          "start": 0,
+          "count": 30,
+          "native": [
+            1080,
+            1920
+          ],
+          "seek_exact": true,
+          "seconds_including_diagnostics_decode": 13.912562842000625,
+          "backend": "vtkEGLRenderWindow",
+          "ssao": true,
+          "ibl": true,
+          "sha256": "940fa2bc6243370471eff751525e0497815828de16608e4e87aba6a1d03ac8da"
+        },
+        {
+          "theme": "mechanical",
+          "start": 30,
+          "count": 30,
+          "native": [
+            1080,
+            1920
+          ],
+          "seek_exact": true,
+          "seconds_including_diagnostics_decode": 13.798607613000058,
+          "backend": "vtkEGLRenderWindow",
+          "ssao": true,
+          "ibl": true,
+          "sha256": "6aa21b7d3480d75ae4e8e38f57b9e6f1fc46440e94bbee02e38404d5c2fba209"
+        }
+      ],
+      "isolated_motion": {
+        "camera_only": {
+          "mean_abs_rgb_delta": 19.50215117026749,
+          "changed": true
+        },
+        "object_only": {
+          "mean_abs_rgb_delta": 5.912250996656379,
+          "changed": true
+        }
+      },
+      "max_camera_step": 0.07310293720831,
+      "max_camera_direction_step_deg": 0.2922561803815348,
+      "max_fov_step_deg": 0.033333333333338544
+    },
+    "anatomy": {
+      "segments": [
+        {
+          "theme": "anatomy",
+          "start": 0,
+          "count": 30,
+          "native": [
+            1080,
+            1920
+          ],
+          "seek_exact": true,
+          "seconds_including_diagnostics_decode": 7.166541384000084,
+          "backend": "vtkEGLRenderWindow",
+          "ssao": true,
+          "ibl": true,
+          "sha256": "9acfedc6d0c0deb282a29e1d1cc1bc471b30bdfe5c64c5d551ad8a503e357b37"
+        },
+        {
+          "theme": "anatomy",
+          "start": 30,
+          "count": 30,
+          "native": [
+            1080,
+            1920
+          ],
+          "seek_exact": true,
+          "seconds_including_diagnostics_decode": 7.256380979999449,
+          "backend": "vtkEGLRenderWindow",
+          "ssao": true,
+          "ibl": true,
+          "sha256": "f517029a8a1977dd2c8552d448016b501e4d88400548749e85850b956d3571cb"
+        }
+      ],
+      "isolated_motion": {
+        "camera_only": {
+          "frames": [
+            0,
+            25
+          ],
+          "mean_abs_rgb_delta": 5.9099209104938275,
+          "changed": true
+        },
+        "object_only": {
+          "frames": [
+            0,
+            5
+          ],
+          "mean_abs_rgb_delta": 1.5981468621399177,
+          "changed": true
+        }
+      },
+      "max_camera_step": 0.08971653291784966,
+      "max_camera_direction_step_deg": 0.42383828771410087,
+      "max_fov_step_deg": 0.04998148148148118
+    },
+    "architecture": {
+      "segments": [
+        {
+          "theme": "architecture",
+          "start": 0,
+          "count": 30,
+          "native": [
+            1080,
+            1920
+          ],
+          "seek_exact": true,
+          "seconds_including_diagnostics_decode": 13.679912314999456,
+          "backend": "vtkEGLRenderWindow",
+          "ssao": true,
+          "ibl": true,
+          "sha256": "9c5e5c2bee0e05dae7645c6192b61e0931da77f50b41dc626c9eff621ae23815"
+        },
+        {
+          "theme": "architecture",
+          "start": 30,
+          "count": 30,
+          "native": [
+            1080,
+            1920
+          ],
+          "seek_exact": true,
+          "seconds_including_diagnostics_decode": 11.958191234998594,
+          "backend": "vtkEGLRenderWindow",
+          "ssao": true,
+          "ibl": true,
+          "sha256": "ed6d632e15843dd375d972c8b2a889afb7e81d2b78ddbf4ab8ad55c20a95d6ed"
+        }
+      ],
+      "isolated_motion": {
+        "camera_only": {
+          "mean_abs_rgb_delta": 12.955671135545268,
+          "changed": true
+        },
+        "object_only": {
+          "mean_abs_rgb_delta": 10.308038194444444,
+          "changed": true
+        }
+      },
+      "max_camera_step": 0.08913891713555147,
+      "max_camera_direction_step_deg": 0.3149265094566069,
+      "max_fov_step_deg": 0.033333333333338544
+    },
+    "product": {
+      "segments": [
+        {
+          "theme": "product",
+          "start": 0,
+          "count": 30,
+          "native": [
+            1080,
+            1920
+          ],
+          "seek_exact": true,
+          "seconds_including_diagnostics_decode": 8.683670459000496,
+          "backend": "vtkEGLRenderWindow",
+          "ssao": true,
+          "ibl": true,
+          "sha256": "9df1b176453e6b2ff5b0c8341097e247705f34cbcd98d6d848ec359002ae4f2c"
+        },
+        {
+          "theme": "product",
+          "start": 30,
+          "count": 30,
+          "native": [
+            1080,
+            1920
+          ],
+          "seek_exact": true,
+          "seconds_including_diagnostics_decode": 9.839264221000121,
+          "backend": "vtkEGLRenderWindow",
+          "ssao": true,
+          "ibl": true,
+          "sha256": "ffbeb921e5d18c69a9515da76426937fce278d2ec865cd20ee64078b32628671"
+        }
+      ],
+      "isolated_motion": {
+        "camera_only": {
+          "mean_abs_rgb_delta": 10.95812483924897,
+          "changed": true
+        },
+        "object_only": {
+          "mean_abs_rgb_delta": 0.37639821244855964,
+          "changed": true
+        }
+      },
+      "max_camera_step": 0.04471024133812313,
+      "max_camera_direction_step_deg": 0.1961333467409809,
+      "max_fov_step_deg": 0.033333333333338544
+    }
+  },
+  "routing_tests": [
+    {
+      "topic": "Cara kerja roda gigi",
+      "profile": "mechanical",
+      "status": "MATCH",
+      "hits": {
+        "mechanical": [
+          "roda gigi"
+        ]
+      }
+    },
+    {
+      "topic": "Cara kerja jantung",
+      "profile": "anatomy",
+      "status": "MATCH",
+      "hits": {
+        "anatomy": [
+          "jantung"
+        ]
+      }
+    },
+    {
+      "topic": "Pembuatan gedung",
+      "profile": "architecture",
+      "status": "MATCH",
+      "hits": {
+        "architecture": [
+          "gedung"
+        ]
+      }
+    },
+    {
+      "topic": "Promosi parfum",
+      "profile": "product",
+      "status": "MATCH",
+      "hits": {
+        "product": [
+          "parfum"
+        ]
+      }
+    },
+    {
+      "topic": "Pintu air bendungan",
+      "profile": "dam",
+      "status": "MATCH",
+      "hits": {
+        "dam": [
+          "bendungan",
+          "pintu air"
+        ]
+      }
+    },
+    {
+      "topic": "Mesin konstruksi bangunan",
+      "profile": null,
+      "status": "REVIEW_REQUIRED",
+      "hits": {
+        "mechanical": [
+          "mesin"
+        ],
+        "architecture": [
+          "bangunan",
+          "konstruksi"
+        ]
+      }
+    },
+    {
+      "topic": "Benda asing",
+      "profile": null,
+      "status": "REVIEW_REQUIRED",
+      "hits": {}
+    }
+  ],
+  "visual_review": {
+    "mechanical": "Hero gears fully visible; plate intentionally touches/crops edge. No meshing contact validation.",
+    "anatomy": "Vessels now within frame; stylized outer heart, no clinical completeness or cutaway test.",
+    "architecture": "Revised side glazing, fins, roof equipment, parapets, paving and bollards; remains small stylized building, not construction simulation.",
+    "product": "Label remains more legible; stylized fictional metal atomizer, not glass/physical transmission.",
+    "scope": "Sampled frames at 0, 1, 1.97 seconds; not continuous playback or independent user evaluation. New themes not proven equal to dam detail, no arbitrary asset generation."
+  },
+  "new_render_seconds_including_diagnostics_and_decode": 86.29513104899888,
+  "source_hash": {
+    "benchmark_v56/camera_path.py": "abf305301ad21bbe481d874f9332beb93a701397009b8f475946ad6de0c9a749",
+    "benchmark_v56/check_reference.py": "bce8a0b4ecdd8037c74cabd3fe4cfdf13ce8d127f6d6b7cdfa73dda0764057e8",
+    "benchmark_v56/dam_base.py": "0de9911a9edf544739e173060fa530962555b4b4d3c7951f26a221172557d2e4",
+    "benchmark_v56/dam_light.py": "96275e42feeb1e82d5744eb2ba9d250c3b5cf01383ac1a46bb30c759b68897fe",
+    "benchmark_v56/dam_physics.py": "49a0e95a4772dfb96f1c1a0e8baaef086b7448ccfcbfedf0d5681f1e291c2f7e",
+    "benchmark_v56/dam_transition.py": "f3c69d187d63ae9bd350fb2304d2a77a0c4ad6eca2ebc392f8644b3c079958d9",
+    "camera57.py": "201a73279cacedef523f33e79814c9faa2ee1c49c3d8d0f5e1698ebef48e99fb",
+    "check_reference57.py": "38b9e26dd211bab85f1c985da3eaeb816f692a7b22758d172f94c05a92e37ef1",
+    "finalize57.py": "1400c8cad45c55ddfbec07a0d3413b674ed2a177c75f71b2dd868d40e8e6fc76",
+    "pipeline49.py": "ee655fb325f7c565dbdb1ca986f98ce669e7743ba987f0ccd066d94f9eeca18e",
+    "profiles57.py": "58f9ff96136b2d1214972aa92553f89ceb87a976ebe0c8e86b38a20d2f4bdab8",
+    "render57.py": "082a9a255b687a66902a69bd6cfbeab1ccbfbe6739b969bab0fd03d32d786713",
+    "scenes/V43/heart43.py": "37de75907bb92b6b9fc2cf9e328fead0d07ae9bda0662ee0759cd23e002737bb",
+    "scenes/V44/volcano44.py": "54cc6a85308547f5113a97f708e70a1ae8b82c65295c63ca30685a034522b89a",
+    "scenes/V45/character45.py": "d36d532f9e697eca513cd081c21542eac856aa2514f8021a83837b32bf33c093",
+    "scenes/V46/rocket46.py": "f61a2bffc79396a6dd74610a8a43a656c75c012ad768cddce0a3b72c21f659f0",
+    "scenes/V48/base.py": "9ee2da6f3854cb5417a64599897893cd0ecfc4bec09dc37ff95b99a5a869c4c1",
+    "scenes/V48/camera48.py": "64775e6972631fa6b47e177e787c926815dc0fa56796d2b82644acdfa08a6118",
+    "scenes/V48/geometry42.py": "447d252bda4d187677a758028d67a1582dec5798833da45a730358f877763d3c",
+    "scenes/V48/production.py": "c6717f99053198125170af6395828aa9afc839878a7961800611391683dab209",
+    "scenes/V48/render41.py": "2d6b52ccaab0748b64b85dcbbc95ba0fd95cbac51cd8c3144f99218cce6ed716",
+    "scenes/new49.py": "859b22ee72b1014f127ac2e97cc65552eff262cb0c3d38f74af611ebbd5a088c",
+    "worker.py": "03c9fdb14acb0ee0bb8325a4d3ed60068ebe195243f32b40027c355a3dbd4c51"
+  },
+  "audio": "No narration by design, visual benchmark only",
+  "ray_tracing": "Not used",
+  "reproduction_v57": {
+    "status": "PASS",
+    "scope": "Identical scene reproduction only, not proof of new-topic quality parity.",
+    "themes": [
+      {
+        "theme": "mechanical",
+        "samples": [
+          {
+            "frame": 0,
+            "psnr_db": 43.989251184809895
+          },
+          {
+            "frame": 30,
+            "psnr_db": 43.47448355055207
+          },
+          {
+            "frame": 59,
+            "psnr_db": 43.2409451825598
+          }
+        ],
+        "seek_exact": true,
+        "pass": true
+      },
+      {
+        "theme": "anatomy",
+        "samples": [
+          {
+            "frame": 0,
+            "psnr_db": 51.0423760667294
+          },
+          {
+            "frame": 30,
+            "psnr_db": 50.6995941777219
+          },
+          {
+            "frame": 59,
+            "psnr_db": 50.536053847015346
+          }
+        ],
+        "seek_exact": true,
+        "pass": true
+      },
+      {
+        "theme": "architecture",
+        "samples": [
+          {
+            "frame": 0,
+            "psnr_db": 46.32534819906101
+          },
+          {
+            "frame": 30,
+            "psnr_db": 46.44608173695283
+          },
+          {
+            "frame": 59,
+            "psnr_db": 46.28830713123244
+          }
+        ],
+        "seek_exact": true,
+        "pass": true
+      },
+      {
+        "theme": "product",
+        "samples": [
+          {
+            "frame": 0,
+            "psnr_db": 46.72181217121071
+          },
+          {
+            "frame": 30,
+            "psnr_db": 46.35565844443527
+          },
+          {
+            "frame": 59,
+            "psnr_db": 46.0205922316925
+          }
+        ],
+        "seek_exact": true,
+        "pass": true
+      }
+    ],
+    "dam": {
+      "scope": "Frozen V5.6 dam reference only; 30 dB is a diagnostic tolerance against saved JPEG, not a universal quality metric. Different hardware may require manual review.",
+      "checks": {
+        "native_capture": true,
+        "static_input_pieces": true,
+        "seek_identical": true,
+        "cfl": true,
+        "mass_residual": true,
+        "nonnegative_depth": true,
+        "reference_clip": true,
+        "reference_jpeg_similarity": true
+      },
+      "frames": [
+        {
+          "frame": 30,
+          "psnr_db_vs_saved_jpeg": 43.758,
+          "mae_rgb": 0.956
+        },
+        {
+          "frame": 90,
+          "psnr_db_vs_saved_jpeg": 44.302,
+          "mae_rgb": 0.822
+        },
+        {
+          "frame": 150,
+          "psnr_db_vs_saved_jpeg": 43.543,
+          "mae_rgb": 0.969
+        }
+      ],
+      "physics": {
+        "model": "conservative 1D upwind transport, prescribed effective gravity acceleration; not CFD",
+        "dx": 0.08499999999999999,
+        "dt": 0.0033333333333333335,
+        "max_CFL": 0.42913906642417343,
+        "velocity_start": 1.6,
+        "velocity_end": 10.94304619381642,
+        "inflow_per_width": [
+          1.27522666666666,
+          5.770412266666531,
+          0.7789013333333252
+        ],
+        "outflow_per_width": [
+          0.6354371221340471,
+          3.9406141217340527,
+          0.2677284323327691
+        ],
+        "storage_per_width": [
+          0.6397895445326173,
+          1.8297981449325984,
+          0.5111729010005642
+        ],
+        "max_mass_residual_per_width": 1.2012613126444194e-13,
+        "minimum_depth": 0.0,
+        "central_arrival_s_at_q_gt_0.02": 2.086666666666667
+      },
+      "reference_video": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "6.000000",
+        "nb_read_frames": "180"
+      },
+      "vtk_version": "9.6.2",
+      "result": "PASS"
+    }
+  },
+  "diagnostic_revision": "First anatomy sample 0/25 exactly one cycle; retested 0/5. Only diagnostic changed, final geometry/timeline unchanged."
+}

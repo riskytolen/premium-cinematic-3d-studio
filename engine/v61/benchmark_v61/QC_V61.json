@@ -1,0 +1,208 @@
+{
+  "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+  "benchmark_active": "6.1",
+  "source_v60_hashes_verified": 69,
+  "source_v60_reproduction": {
+    "samples": [
+      {
+        "frame": 567,
+        "psnr_db": 43.456353539241796,
+        "pass": true
+      },
+      {
+        "frame": 694,
+        "psnr_db": 43.593312280743255,
+        "pass": true
+      },
+      {
+        "frame": 820,
+        "psnr_db": 45.94762534877024,
+        "pass": true
+      }
+    ],
+    "seek_exact": true,
+    "technical_pass": true,
+    "scope": "identical scene reproduction against JPEG, not general visual quality"
+  },
+  "highlight_test": {
+    "ab": [
+      {
+        "frame": 525,
+        "active": {
+          "head": 1.0
+        },
+        "changed_pixels": 503360,
+        "native": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 576,
+        "active": {
+          "disc": 1.0
+        },
+        "changed_pixels": 125843,
+        "native": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 617,
+        "active": {
+          "face": 1.0
+        },
+        "changed_pixels": 280204,
+        "native": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 775,
+        "active": {
+          "gripper": 1.0
+        },
+        "changed_pixels": 37064,
+        "native": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "frame": 842,
+        "active": {
+          "thrust": 1.0
+        },
+        "changed_pixels": 287656,
+        "native": [
+          1080,
+          1920
+        ]
+      }
+    ],
+    "seek_exact": true,
+    "restore_exact": true,
+    "pieces": 999,
+    "registry": {
+      "head": 11,
+      "disc": 1,
+      "face": 2,
+      "gripper": 4,
+      "thrust": 2
+    }
+  },
+  "baseline_parity": [
+    {
+      "frame": 525,
+      "psnr_db": 40.24999126421111,
+      "pixel_identical": false
+    },
+    {
+      "frame": 576,
+      "psnr_db": 41.27123867735268,
+      "pixel_identical": false
+    },
+    {
+      "frame": 617,
+      "psnr_db": 42.261368997591276,
+      "pixel_identical": false
+    },
+    {
+      "frame": 775,
+      "psnr_db": 40.04830689058309,
+      "pixel_identical": false
+    },
+    {
+      "frame": 842,
+      "psnr_db": 39.50989079917502,
+      "pixel_identical": false
+    }
+  ],
+  "diesel_still_test": {
+    "cue_source": "manual demo timestamps, no narration",
+    "tests": [
+      {
+        "target": "piston",
+        "time": 4.2,
+        "changed_pixels": 94339,
+        "active": {
+          "piston": 1.0
+        },
+        "actor_count": 4,
+        "native": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "target": "crankshaft",
+        "time": 8.4,
+        "changed_pixels": 195626,
+        "active": {
+          "crankshaft": 1.0
+        },
+        "actor_count": 42,
+        "native": [
+          1080,
+          1920
+        ]
+      },
+      {
+        "target": "exhaust_valve",
+        "time": 10.35,
+        "changed_pixels": 22966,
+        "active": {
+          "exhaust_valve": 1.0
+        },
+        "actor_count": 4,
+        "native": [
+          1080,
+          1920
+        ]
+      }
+    ],
+    "restore_exact": true
+  },
+  "raw_unique_frames": 394,
+  "render_elapsed_total_seconds": 220.60859014300013,
+  "files": [
+    {
+      "file": "V61_Highlight_Clean.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "frames": 394,
+      "video_duration": 13.133333,
+      "audio_duration": 13.133,
+      "audio_sample_rate": "48000",
+      "full_decode": "PASS",
+      "pts_uniform": true,
+      "size_bytes": 18148247,
+      "sha256": "12230d797c8444645e9d73da56fd727a39177101b34e7db527684e244758a265"
+    },
+    {
+      "file": "V61_Narrative_Highlight.mp4",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "frames": 394,
+      "video_duration": 13.133333,
+      "audio_duration": 13.133,
+      "audio_sample_rate": "48000",
+      "full_decode": "PASS",
+      "pts_uniform": true,
+      "size_bytes": 18149286,
+      "sha256": "8ea721a9b3c5ac0e604cddce5691e506f3e3181b13cfd8c657bdc5f1b00a87c5"
+    }
+  ],
+  "limitations": [
+    "Five cues authored manually with actual word timing; no automatic object recognition.",
+    "PBR tint, not physical emission or bloom/outline.",
+    "Rock-face group is illustrative; gripper partly cropped.",
+    "13.13-second enhancement benchmark, not new 60-second production.",
+    "Soft subtitle track may need enabling in player.",
+    "Full cross-theme visual parity not yet established."
+  ]
+}

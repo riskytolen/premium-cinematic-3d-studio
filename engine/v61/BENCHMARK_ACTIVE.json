@@ -1,0 +1,21 @@
+{
+  "policy_version": "6.1",
+  "active_benchmark": "6.1",
+  "minimum_quality": "V6.1 narrative object highlight + retained V6.0 60s production, V5.9 mechanical, V5.8 VFX, V5.7 cross-theme and V5.6 dam anchors; no downgrade",
+  "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+  "reference": "benchmark_v61/V61_Narrative_Highlight.mp4",
+  "prior_suite": "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+  "source": "benchmark_v61/gotthard/source/highlight61.py",
+  "demo": "benchmark_v61/gotthard/source/demo61.py",
+  "qc": "benchmark_v61/QC_V61.json",
+  "cue_map": "benchmark_v61/Highlight_Cues.json",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "new_native_frames": 394,
+  "duration": 13.133333333333333,
+  "highlight_mode": "PBR material tint; actual audio timing; manually mapped semantic registry",
+  "speed_policy": "Quality First; no speed-driven simplification; OSPRay off",
+  "prior_suite_sha256": "1b4b63d51645eb94be2544d53e205552624ed733e15492638783947ef34c2c5b",
+  "distribution": "addon; requires separate V6.0 pack for cumulative references"
+}

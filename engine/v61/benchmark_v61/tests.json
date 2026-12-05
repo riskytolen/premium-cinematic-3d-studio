@@ -1,0 +1,69 @@
+{
+  "ab": [
+    {
+      "frame": 525,
+      "active": {
+        "head": 1.0
+      },
+      "changed_pixels": 503360,
+      "native": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "frame": 576,
+      "active": {
+        "disc": 1.0
+      },
+      "changed_pixels": 125843,
+      "native": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "frame": 617,
+      "active": {
+        "face": 1.0
+      },
+      "changed_pixels": 280204,
+      "native": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "frame": 775,
+      "active": {
+        "gripper": 1.0
+      },
+      "changed_pixels": 37064,
+      "native": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "frame": 842,
+      "active": {
+        "thrust": 1.0
+      },
+      "changed_pixels": 287656,
+      "native": [
+        1080,
+        1920
+      ]
+    }
+  ],
+  "seek_exact": true,
+  "restore_exact": true,
+  "pieces": 999,
+  "registry": {
+    "head": 11,
+    "disc": 1,
+    "face": 2,
+    "gripper": 4,
+    "thrust": 2
+  }
+}

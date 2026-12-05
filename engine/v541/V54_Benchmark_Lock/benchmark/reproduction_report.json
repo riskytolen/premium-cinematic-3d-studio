@@ -1,0 +1,67 @@
+{
+  "scope": "Frozen V5.4 dam reference only; 30 dB is a diagnostic tolerance against saved JPEG, not a universal quality metric. Different hardware may require manual review.",
+  "checks": {
+    "native_capture": true,
+    "static_input_pieces": true,
+    "seek_identical": true,
+    "cfl": true,
+    "mass_residual": true,
+    "nonnegative_depth": true,
+    "reference_clip": true,
+    "reference_jpeg_similarity": true
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "psnr_db_vs_saved_jpeg": 43.265,
+      "mae_rgb": 0.854
+    },
+    {
+      "frame": 90,
+      "psnr_db_vs_saved_jpeg": 44.164,
+      "mae_rgb": 0.801
+    },
+    {
+      "frame": 150,
+      "psnr_db_vs_saved_jpeg": 42.764,
+      "mae_rgb": 1.027
+    }
+  ],
+  "physics": {
+    "model": "conservative 1D upwind transport, prescribed effective gravity acceleration; not CFD",
+    "dx": 0.08499999999999999,
+    "dt": 0.0033333333333333335,
+    "max_CFL": 0.42913906642417343,
+    "velocity_start": 1.6,
+    "velocity_end": 10.94304619381642,
+    "inflow_per_width": [
+      1.27522666666666,
+      5.770412266666531,
+      0.7789013333333252
+    ],
+    "outflow_per_width": [
+      0.6354371221340471,
+      3.9406141217340527,
+      0.2677284323327691
+    ],
+    "storage_per_width": [
+      0.6397895445326173,
+      1.8297981449325984,
+      0.5111729010005642
+    ],
+    "max_mass_residual_per_width": 1.2012613126444194e-13,
+    "minimum_depth": 0.0,
+    "central_arrival_s_at_q_gt_0.02": 2.086666666666667
+  },
+  "reference_video": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "6.000000",
+    "nb_read_frames": "180"
+  },
+  "vtk_version": "9.6.2",
+  "result": "PASS"
+}

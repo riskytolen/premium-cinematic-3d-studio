@@ -1,0 +1,134 @@
+{
+  "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+  "native": [
+    1080,
+    1920
+  ],
+  "frames": 180,
+  "unique_raw_frames": 180,
+  "fps": 30,
+  "duration": 6,
+  "rod_length_max_error": 4.440892098500626e-16,
+  "piston_travel": 1.2400000000000002,
+  "render_seconds": 59.11692153799959,
+  "decode": "PASS",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1080,
+        "height": 1920,
+        "coded_width": 1080,
+        "coded_height": 1920,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 92160,
+        "duration": "6.000000",
+        "bit_rate": "7446034",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "180",
+        "extradata_size": 47,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      }
+    ],
+    "format": {
+      "filename": "/mnt/data/VTK_V58/V58_Diesel_Benchmark.mp4",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "6.000000",
+      "size": "5587605",
+      "bit_rate": "7450140",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf61.7.103"
+      }
+    }
+  },
+  "diagnostics": {
+    "seek_identical_intake": true,
+    "seek_identical_combustion": true,
+    "object_only_mean_abs_pixel_delta": 3.464316647376543,
+    "camera_only_mean_abs_pixel_delta": 33.292717656893004,
+    "vfx_ab_mean_abs_pixel_delta": 1.3887430877057614,
+    "volume_only_mean_abs_pixel_delta": 0.005431938014403292,
+    "volume_grid": [
+      48,
+      48,
+      56
+    ],
+    "backend": "vtkEGLRenderWindow",
+    "vtk_version": "9.6.2",
+    "source_sha256": "1517552531255505bea30d9e09b6dfb976a2793fac65f8024122d7f6fe986b32"
+  },
+  "prior_hashes_verified": 105,
+  "prior_reproduction_samples_pass": 15,
+  "source_reuse": [
+    "camera57.py",
+    "motor_geometry.py (extracted from Motor_VTK_Source.zip)",
+    "synthetic environment profile adapted from V5.7 base.py"
+  ],
+  "limits": [
+    "single-cylinder stylized cutaway; no manufacturer CAD",
+    "particle trajectories and flame are illustrative, no CFD or thermodynamic solver",
+    "no validated valve timing or exact compression ratio",
+    "procedural volume density, subtle independent visual contribution, not physical light scattering",
+    "no ray tracing, motion blur, full engine load simulation or audio in benchmark"
+  ],
+  "sources": [
+    "https://pcidiesel.com/literature/pci_forms/4_cycle_principle.htm",
+    "https://4btengines.com/how-does-a-diesel-engine-work/"
+  ]
+}

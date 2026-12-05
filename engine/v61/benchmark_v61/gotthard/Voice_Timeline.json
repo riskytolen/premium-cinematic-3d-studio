@@ -1,0 +1,178 @@
+{
+  "original_duration": 64.809796,
+  "tempo": 1.0801632666666667,
+  "target_duration": 60,
+  "phrases": [
+    [
+      0,
+      1.474,
+      "Bagaimana manusia menembus"
+    ],
+    [
+      1.544,
+      2.473,
+      "Pegunungan Alpen"
+    ],
+    [
+      2.519,
+      3.936,
+      "dengan terowongan sepanjang"
+    ],
+    [
+      3.994,
+      5.666,
+      "lima puluh tujuh kilometer?"
+    ],
+    [
+      5.991,
+      8.626,
+      "Inilah Gotthard Base Tunnel di Swiss."
+    ],
+    [
+      8.905,
+      10.391,
+      "Jalurnya terdiri dari dua"
+    ],
+    [
+      10.449,
+      12.434,
+      "terowongan kereta yang sejajar."
+    ],
+    [
+      12.875,
+      14.756,
+      "Sebagian besar penggalian dilakukan"
+    ],
+    [
+      14.814,
+      16.73,
+      "menggunakan mesin bor raksasa,"
+    ],
+    [
+      16.939,
+      18.042,
+      "atau TBM."
+    ],
+    [
+      18.216,
+      19.69,
+      "Kepala pemotong berputar,"
+    ],
+    [
+      19.783,
+      20.979,
+      "menekan cakram baja"
+    ],
+    [
+      21.049,
+      22.628,
+      "ke permukaan batuan keras."
+    ],
+    [
+      22.802,
+      24.404,
+      "Tekanan tinggi memecahkan batu"
+    ],
+    [
+      24.462,
+      25.786,
+      "menjadi kepingan kecil,"
+    ],
+    [
+      25.937,
+      27.167,
+      "bukan melelehkannya."
+    ],
+    [
+      27.376,
+      28.873,
+      "Sepatu gripper menahan mesin"
+    ],
+    [
+      28.932,
+      29.663,
+      "pada dinding."
+    ],
+    [
+      29.779,
+      31.161,
+      "Silinder hidrolik mendorong"
+    ],
+    [
+      31.195,
+      32.252,
+      "kepala bor maju."
+    ],
+    [
+      32.426,
+      34.609,
+      "Pecahan batu dikumpulkan dan dialirkan"
+    ],
+    [
+      34.667,
+      37.151,
+      "melalui konveyor menuju sistem pengangkutan."
+    ],
+    [
+      37.593,
+      39.787,
+      "Di belakang mesin, batuan diperkuat"
+    ],
+    [
+      39.856,
+      41.331,
+      "dengan angkur, baja,"
+    ],
+    [
+      41.377,
+      43.92,
+      "dan beton semprot sesuai kondisi geologi."
+    ],
+    [
+      44.199,
+      46.208,
+      "Setelah itu, lapisan beton permanen"
+    ],
+    [
+      46.254,
+      48.541,
+      "dibentuk menggunakan bekisting khusus."
+    ],
+    [
+      48.715,
+      50.886,
+      "Terowongan kemudian dilengkapi rel,"
+    ],
+    [
+      51.002,
+      53.417,
+      "listrik, dan berbagai sistem keselamatan."
+    ],
+    [
+      53.696,
+      55.67,
+      "Setelah tujuh belas tahun pembangunan,"
+    ],
+    [
+      55.844,
+      58.165,
+      "terowongan dibuka untuk layanan komersial"
+    ],
+    [
+      58.247,
+      60.545,
+      "pada Desember dua ribu enam belas."
+    ],
+    [
+      60.871,
+      62.368,
+      "Kini kereta melintasi Alpen"
+    ],
+    [
+      62.449,
+      64.783,
+      "melalui jalur jauh di bawah pegunungan."
+    ]
+  ],
+  "timing_source": "ElevenLabs word timestamps, grouped into subtitle phrases"
+}

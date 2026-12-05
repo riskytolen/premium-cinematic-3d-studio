@@ -1,0 +1,32 @@
+{
+  "policy_version": "5.7",
+  "active_benchmark": "5.7",
+  "minimum_quality": "5.7 reference suite + retained V5.6 dam anchor; no downgrade",
+  "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+  "reference": {
+    "new_video": "V57_Cross_Theme_Benchmark.mp4",
+    "combined_video": "V57_Reference_Reel.mp4",
+    "dam_anchor": "benchmark_v56/V56_Dam_Benchmark.mp4",
+    "qc": "QC_V57.json",
+    "reproduction": "Reproduction_V57.json",
+    "checker": "check_reference57.py",
+    "technical_check": "finalize57.py",
+    "storyboard": "Storyboard_V57.jpg",
+    "source": [
+      "profiles57.py",
+      "camera57.py",
+      "render57.py",
+      "scenes/",
+      "benchmark_v56/"
+    ]
+  },
+  "render": {
+    "native_width": 1080,
+    "native_height": 1920,
+    "fps": 30,
+    "new_frames": 240,
+    "anchor_frames": 180,
+    "reel_frames": 420
+  },
+  "promotion_rule": "New actually tested suite must preserve previous anchors; production visual parity remains a hard gate; failed features cannot be declared PASS."
+}

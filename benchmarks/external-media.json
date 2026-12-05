@@ -1,0 +1,1042 @@
+{
+  "media": [
+    {
+      "version": "v541",
+      "archive": "V5.4.1_Benchmark_Lock_Production_Pack.zip",
+      "member": "V54_Benchmark_Lock/benchmark/frame_150.jpg",
+      "bytes": 357533,
+      "sha256": null,
+      "kind": "external_media"
+    },
+    {
+      "version": "v541",
+      "archive": "V5.4.1_Benchmark_Lock_Production_Pack.zip",
+      "member": "V54_Benchmark_Lock/benchmark/frame_090.jpg",
+      "bytes": 278014,
+      "sha256": null,
+      "kind": "external_media"
+    },
+    {
+      "version": "v541",
+      "archive": "V5.4.1_Benchmark_Lock_Production_Pack.zip",
+      "member": "V54_Benchmark_Lock/benchmark/Dam_Storyboard_V54.jpg",
+      "bytes": 344499,
+      "sha256": null,
+      "kind": "external_media"
+    },
+    {
+      "version": "v541",
+      "archive": "V5.4.1_Benchmark_Lock_Production_Pack.zip",
+      "member": "V54_Benchmark_Lock/benchmark/V54_Dam_Benchmark.mp4",
+      "bytes": 7249791,
+      "sha256": null,
+      "kind": "external_media"
+    },
+    {
+      "version": "v541",
+      "archive": "V5.4.1_Benchmark_Lock_Production_Pack.zip",
+      "member": "V54_Benchmark_Lock/benchmark/frame_000.jpg",
+      "bytes": 289542,
+      "sha256": null,
+      "kind": "external_media"
+    },
+    {
+      "version": "v551",
+      "archive": "V5.5.1_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v55/Storyboard_V55.jpg",
+      "bytes": 358977,
+      "sha256": "d3b93fa199d99caf1b2597047eb9b0c637d333ebb5919b923d27931a91de70e1",
+      "kind": "external_media"
+    },
+    {
+      "version": "v551",
+      "archive": "V5.5.1_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v55/V55_Dam_Benchmark.mp4",
+      "bytes": 7962966,
+      "sha256": "d828e427ec547e1d16e60e853e1156b660dfce94ff99d3212a179bc10856b68d",
+      "kind": "external_media"
+    },
+    {
+      "version": "v551",
+      "archive": "V5.5.1_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v55/frame_030.jpg",
+      "bytes": 343222,
+      "sha256": "40695616597f1574a32e56dbdcae1e3152e59c52e2006e83b514427523700122",
+      "kind": "external_media"
+    },
+    {
+      "version": "v551",
+      "archive": "V5.5.1_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v55/frame_090.jpg",
+      "bytes": 307146,
+      "sha256": "8887430da05df6a1c128a0f71ce291805bcbbaf8ccc2f88106fcbb53e3fd1310",
+      "kind": "external_media"
+    },
+    {
+      "version": "v551",
+      "archive": "V5.5.1_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v55/frame_150.jpg",
+      "bytes": 376984,
+      "sha256": "9a6e2c2dec2be0b0192216740637a6099800e2334b5321b6efa6d6d3d8c92c2c",
+      "kind": "external_media"
+    },
+    {
+      "version": "v56",
+      "archive": "V5.6_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v56/Comparison_V56.jpg",
+      "bytes": 317788,
+      "sha256": "26f122ee2c5706a3f433013654bba3547faeddf7283280c053d9286cc34a8dd7",
+      "kind": "external_media"
+    },
+    {
+      "version": "v56",
+      "archive": "V5.6_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v56/V56_Dam_Benchmark.mp4",
+      "bytes": 8446201,
+      "sha256": "21404199eb63e9ab954d0f452fa0b48f4ff490c50d9e460de35850fc5c643409",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "V57_Cross_Theme_Benchmark.mp4",
+      "bytes": 4988033,
+      "sha256": "410922f44c6650480f29fe12dcb99e7dd36a32bb8be9833a754883eab8b04807",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "V57_Reference_Reel.mp4",
+      "bytes": 13433375,
+      "sha256": "953a73ac0b4683a89e110330a8e87b2cf85b4a2021b47ddc430350d9f9bb3de8",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v56/Comparison_V56.jpg",
+      "bytes": 317788,
+      "sha256": "26f122ee2c5706a3f433013654bba3547faeddf7283280c053d9286cc34a8dd7",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v56/frame_150.jpg",
+      "bytes": 380965,
+      "sha256": "b24bf7ad8ed5df60218eb0a256cd122adea490cb39ce45d17ce33c86546d741a",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v56/frame_030.jpg",
+      "bytes": 353880,
+      "sha256": "e843cb39db0f7144f62b5b594b2a31efd1ad4144153a9e58f0a9375e51e75416",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v56/V56_Dam_Benchmark.mp4",
+      "bytes": 8446201,
+      "sha256": "21404199eb63e9ab954d0f452fa0b48f4ff490c50d9e460de35850fc5c643409",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v56/frame_090.jpg",
+      "bytes": 304833,
+      "sha256": "28662070943b5cf1c61ae75c22891b98cabe5031243a6ad4085cb6f16202d483",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v56/Storyboard_V56.jpg",
+      "bytes": 233739,
+      "sha256": "abe05f8b7accb01ab809e7a7fa39910eceba81e3b5b69d063296c5fdc42a7ef5",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_object_only_25.jpg",
+      "bytes": 105268,
+      "sha256": "9637abfe4821d1e81c032ff3784a5dc505dd0b1e80056d0e71b71f48e70b4063",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_object_only_25.jpg",
+      "bytes": 177450,
+      "sha256": "1efb8bbda29105f31a63706c6fb204ca687241c14a6f3fc92eb8de7085d1d936",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_frame_059.jpg",
+      "bytes": 114135,
+      "sha256": "3cf910ca19e80face32cbb61730acf33b6be6c0909948f3572b84601b8b24262",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_frame_029.jpg",
+      "bytes": 111983,
+      "sha256": "d64785b5efb4819c6833b40146fbe5fb3ce1d10bfca4f251a0b1899e980a1dea",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_030.mp4",
+      "bytes": 579400,
+      "sha256": "ed6d632e15843dd375d972c8b2a889afb7e81d2b78ddbf4ab8ad55c20a95d6ed",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_frame_030.jpg",
+      "bytes": 112029,
+      "sha256": "c44731373b44b8a485572c9733f0321dd30879aa132aeed767469e9015bd4f05",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_frame_045.jpg",
+      "bytes": 115184,
+      "sha256": "6df8f042f524e45aef61ad58ee849c75e1559a85356e3ab581dd904aa6ea6a9e",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_object_only_0.jpg",
+      "bytes": 177662,
+      "sha256": "d7fc27d2778d995a835b9132b6fac161e78a1963ab3b58040a8cea34251e2237",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_frame_030.jpg",
+      "bytes": 181647,
+      "sha256": "f77e40678746e31ef3835b998174834a16ec7f8419a6d2c5818217ec17ab393c",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_frame_059.jpg",
+      "bytes": 181854,
+      "sha256": "238662d559acdb39e045e631a52b05e5221a6d5213bbd04f91110df23949c464",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_camera_only_0.jpg",
+      "bytes": 177662,
+      "sha256": "d7fc27d2778d995a835b9132b6fac161e78a1963ab3b58040a8cea34251e2237",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_camera_only_25.jpg",
+      "bytes": 113754,
+      "sha256": "e91e06bca68a286a096d48acf6165b4f3cbb4a47e99f82ac4202aba47eb01dee",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_000.mp4",
+      "bytes": 202992,
+      "sha256": "9acfedc6d0c0deb282a29e1d1cc1bc471b30bdfe5c64c5d551ad8a503e357b37",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_030.mp4",
+      "bytes": 219751,
+      "sha256": "f517029a8a1977dd2c8552d448016b501e4d88400548749e85850b956d3571cb",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_frame_045.jpg",
+      "bytes": 240677,
+      "sha256": "958647754374fd1a14e69d34e3d3c0e990afec60090c0d2279a24a47b7279772",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_camera_only_25.jpg",
+      "bytes": 253927,
+      "sha256": "2afb35bce0a812331aef0f8a4382907a1ec05d96dc075b460e92caedb337f44f",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_camera_only_0.jpg",
+      "bytes": 105268,
+      "sha256": "9637abfe4821d1e81c032ff3784a5dc505dd0b1e80056d0e71b71f48e70b4063",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_frame_030.jpg",
+      "bytes": 317524,
+      "sha256": "c63c3da324f407ff339586c4fee0aa2640b9eb6e98fd0b2b3c94ae7cdc6515ea",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_frame_029.jpg",
+      "bytes": 237119,
+      "sha256": "a6e9ec755f5ec8652ff469544045686d44c7de1d3e5dd08c6ae476fb526fc6a0",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_frame_015.jpg",
+      "bytes": 305046,
+      "sha256": "47ecaeb1959e0f0dfa254e042a6750a9f7c0ea5c113f22c7552ddc14b9eda330",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_frame_029.jpg",
+      "bytes": 180153,
+      "sha256": "98c2d731aebb582162d733f8fe658cff7a0e3213bc65ef77504e7188fde2a325",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_object_only_25.jpg",
+      "bytes": 234654,
+      "sha256": "2119ff4074321638e9712ed16b7c1b1974fa87a492bd9c809b1caa733877013e",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_000.mp4",
+      "bytes": 600377,
+      "sha256": "9c5e5c2bee0e05dae7645c6192b61e0931da77f50b41dc626c9eff621ae23815",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_frame_045.jpg",
+      "bytes": 181865,
+      "sha256": "0c9eb88dd899ab2a930a950077ce53fb58a19e6b15583ab2b74ffc11dac5339d",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_frame_000.jpg",
+      "bytes": 286452,
+      "sha256": "8ea1bf08456a66760879fb8e6eda3c8aeb2eabaf9a9a9d141d734d426efa28ff",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_camera_only_0.jpg",
+      "bytes": 286452,
+      "sha256": "8ea1bf08456a66760879fb8e6eda3c8aeb2eabaf9a9a9d141d734d426efa28ff",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_frame_059.jpg",
+      "bytes": 335939,
+      "sha256": "6dc6d581f6d40d4e1b0c5ebfe0303fb42194c89551ec252717cb2cb3ca49cd8e",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_camera_only_25.jpg",
+      "bytes": 180874,
+      "sha256": "fbfd38e2fac1bbb076ff6485fa8019fdcd410289bbb9d3a97ccf76da733cdb69",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_object_only_0.jpg",
+      "bytes": 286452,
+      "sha256": "8ea1bf08456a66760879fb8e6eda3c8aeb2eabaf9a9a9d141d734d426efa28ff",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_object_only_0.jpg",
+      "bytes": 105268,
+      "sha256": "9637abfe4821d1e81c032ff3784a5dc505dd0b1e80056d0e71b71f48e70b4063",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_frame_015.jpg",
+      "bytes": 247779,
+      "sha256": "33695aa496d978b6e76242fe298b6a1ed96c619e9b62a9a24948d1698612dbc8",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_030.mp4",
+      "bytes": 405357,
+      "sha256": "ffbeb921e5d18c69a9515da76426937fce278d2ec865cd20ee64078b32628671",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_object_only_5.jpg",
+      "bytes": 102915,
+      "sha256": "6fb7bf9d56c9f8ba69f749630a27b53b881f2653ae96fd2af6d7c2b4b349c587",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_030.mp4",
+      "bytes": 1346439,
+      "sha256": "6aa21b7d3480d75ae4e8e38f57b9e6f1fc46440e94bbee02e38404d5c2fba209",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_frame_000.jpg",
+      "bytes": 251606,
+      "sha256": "30825fb00550471fa5d63ef73ec1e2e93d61317f14b06a879e5a8cb39d47ec08",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_camera_only_25.jpg",
+      "bytes": 315454,
+      "sha256": "108438c76bc7dfdda93c3429f78aeff69601c89a38ad66332abb8e727a11547e",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_frame_000.jpg",
+      "bytes": 177662,
+      "sha256": "d7fc27d2778d995a835b9132b6fac161e78a1963ab3b58040a8cea34251e2237",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_camera_only_0.jpg",
+      "bytes": 251606,
+      "sha256": "30825fb00550471fa5d63ef73ec1e2e93d61317f14b06a879e5a8cb39d47ec08",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_000.mp4",
+      "bytes": 405095,
+      "sha256": "9df1b176453e6b2ff5b0c8341097e247705f34cbcd98d6d848ec359002ae4f2c",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_object_only_25.jpg",
+      "bytes": 286505,
+      "sha256": "3d1b11e1a007d37a877e27075773fd6ac12e8e9bf1f248be83451debf40be518",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_frame_000.jpg",
+      "bytes": 105268,
+      "sha256": "9637abfe4821d1e81c032ff3784a5dc505dd0b1e80056d0e71b71f48e70b4063",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_object_only_0.jpg",
+      "bytes": 251606,
+      "sha256": "30825fb00550471fa5d63ef73ec1e2e93d61317f14b06a879e5a8cb39d47ec08",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_frame_045.jpg",
+      "bytes": 330030,
+      "sha256": "1656f90aac57e2b4a6a6da1a4b5c01422f4b4c1608031ae31eaf74e77b867f08",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/anatomy_frame_015.jpg",
+      "bytes": 111358,
+      "sha256": "8847841dd571e52bfb99ff443ccb35585fa89ef87365483710949c61aeb25abf",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/product_frame_015.jpg",
+      "bytes": 180294,
+      "sha256": "09b8bb7d91980473e7ee4cc8d0105ee0dc929ca72ee9d7003fedc758ba9d95f6",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_frame_029.jpg",
+      "bytes": 317083,
+      "sha256": "16ec09de1aa4e3db35ae232474166e47709dd3c9f65a4220e90aff432e731dfd",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/mechanical_000.mp4",
+      "bytes": 1234311,
+      "sha256": "940fa2bc6243370471eff751525e0497815828de16608e4e87aba6a1d03ac8da",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_frame_030.jpg",
+      "bytes": 236723,
+      "sha256": "ccee94b74d4e331f9851578528bf0baa719f4f380fb00fc001438e432273f35f",
+      "kind": "external_media"
+    },
+    {
+      "version": "v57",
+      "archive": "V5.7_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "results/architecture_frame_059.jpg",
+      "bytes": 246689,
+      "sha256": "c58a0b7619f83268353ae3533bc06874bbaa5978588a0f692d079d727d3303ef",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/V58_Diesel_Benchmark.mp4",
+      "bytes": 5587605,
+      "sha256": "f6af1cfaeeff12dd2db06863bef07ffb491364e12ae76635ccca201dc67005b7",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/V58_Diesel_Phases.mp4",
+      "bytes": 5397401,
+      "sha256": "22cbe1fd3f676c59e59404fcc3982e883efed698862867701e18c47710a7e31c",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/Comparison_V58.jpg",
+      "bytes": 161900,
+      "sha256": "04409bd322c27186a4f1d20a0956cd04e512664c77a8984c6c120e648034a789",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_157.jpg",
+      "bytes": 273083,
+      "sha256": "7e53b1bfe52d04a3a6fb13d7a9f3388b23fd76aca0293405e882e76e040a2267",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_045.jpg",
+      "bytes": 275314,
+      "sha256": "a51dfd6cfdb16ec36f45a4898f36c63d53a62b93ae2a25341ced00d575b30743",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_067.jpg",
+      "bytes": 271940,
+      "sha256": "193887b907dfdd61879665dc87ae346395c65d64757ce823b3e5d777c34e0bfe",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_179.jpg",
+      "bytes": 221631,
+      "sha256": "25bf567d4b18f8d36d365f89732e1af30f027c557f8c84ce4a5017dd8eb28a5e",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_135.jpg",
+      "bytes": 308485,
+      "sha256": "b36b49a94fde92b0accde7091f32d4a4f3a9009997db7a1f72dc30faa8da9f86",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_090.jpg",
+      "bytes": 254300,
+      "sha256": "aa9854c30806c9f2c4785204e0fcc962e010b1107559396a1d524cdbd407064c",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_022.jpg",
+      "bytes": 245864,
+      "sha256": "058970a88fe26a72d06f933c21ce786f98b8cbc5c17c532e1c0da25cc927b6e6",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_110.jpg",
+      "bytes": 299302,
+      "sha256": "6f8ed93ce86536351e919b4e6ce97dcd37291de932d991ef39876c20b4f17812",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_095.jpg",
+      "bytes": 262730,
+      "sha256": "226267cc94a7de2e9268c0352b31a9485e9d2eed5e0cf413b7e34d0beb9b9f33",
+      "kind": "external_media"
+    },
+    {
+      "version": "v58",
+      "archive": "V5.8_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v58/frame_000.jpg",
+      "bytes": 196598,
+      "sha256": "4ba5d7e0a0b681814f6880f757e8859e429b9dc239b14993c40d91c40a8278ce",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_252.jpg",
+      "bytes": 323736,
+      "sha256": "fa93f75ae168dcf3cb3e63005775e85b16235b2275900b66067371aad717922a",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_171.jpg",
+      "bytes": 318971,
+      "sha256": "18f6066204c6cee8e24810ca031823da73e4e2c1ca9ddcc6e1722e97fb5932ff",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_045.jpg",
+      "bytes": 273251,
+      "sha256": "9cbd9dd68f03e94236f93b39d1f45814675295591f1bbe04072664377e606ec7",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/V59_Diesel_Benchmark.mp4",
+      "bytes": 13852113,
+      "sha256": "ac3e421045f1b502121c19d91de3f1db1c5a0ada6e8405bf03ae2c66047eb348",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_310.jpg",
+      "bytes": 309328,
+      "sha256": "a2ba584025d5c568d11db00d1563d9966d835468353840b7a27e29cdfd3100f4",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/V59_Diesel_Phases.mp4",
+      "bytes": 13323853,
+      "sha256": "91c0f6dcba846a774a3deab86b80187be7cb918876a815ee410a5d10d825a778",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_190.jpg",
+      "bytes": 344108,
+      "sha256": "45cd7ad7be0ab72333afa4200ac9a93ff85378dbeef1c3bb5ee959bc55e9936e",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_075.jpg",
+      "bytes": 358078,
+      "sha256": "cd440b885fb4d799180e8305cb333cce69247b7a4f3c193147c0681758fa6d7f",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_126.jpg",
+      "bytes": 337425,
+      "sha256": "9baa7d188917e8add8843b5eb04507f5c28355d023e199af38a8f82531852963",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_021.jpg",
+      "bytes": 241191,
+      "sha256": "793adfa297cfc9fba450b77953a9180874160f6385efa4b09b3f63f6bea75390",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_359.jpg",
+      "bytes": 190940,
+      "sha256": "a95341b61daddc67623d7374c0c74355f51ab75240f0214bb54c70469195281a",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_219.jpg",
+      "bytes": 373380,
+      "sha256": "829d7e32a7dfe5184dcc0f4687fc0d5430bdec2c6a1068050c284a3ec0ef3e21",
+      "kind": "external_media"
+    },
+    {
+      "version": "v59",
+      "archive": "V5.9_Latest_Benchmark_Lock_Production_Pack.zip",
+      "member": "benchmark_v59/frame_000.jpg",
+      "bytes": 200528,
+      "sha256": "26930516c1d6ffe1d237d517931595af0e353debb2fef92dc45cd64d9aa0a4e6",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/V61_Narrative_Highlight.mp4",
+      "bytes": 18149286,
+      "sha256": "8ea721a9b3c5ac0e604cddce5691e506f3e3181b13cfd8c657bdc5f1b00a87c5",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/gotthard/frame_0820.jpg",
+      "bytes": 296506,
+      "sha256": "cd9a3d596f15b897264d94930d1fdbc8c9a1dd45d7f6eb1fbbf59c315481b937",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/gotthard/Voice_Mix.m4a",
+      "bytes": 1451725,
+      "sha256": "b7315a66cf55993199057b2c5a178973003becf401c093d0aa944315acd205eb",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/gotthard/frame_0567.jpg",
+      "bytes": 421822,
+      "sha256": "8ce63e2a150e7ce5db3c9b7c830dba598e6d91ab0070dd5e30b7757c1e92665d",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/gotthard/frame_0694.jpg",
+      "bytes": 436057,
+      "sha256": "9fad93e1149511065fcf01489933656e9b9b495d8b6f2dff4a55564b4d5a2679",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/off_525.jpg",
+      "bytes": 387594,
+      "sha256": "620d68a7eb076ea479381db5e21443f591ddae211c4dea90e364e5e0e75c6b00",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/off_576.jpg",
+      "bytes": 427140,
+      "sha256": "7f0da9cd43dcb9ac88f7360aab909cfb448f1f115043237b0b5b5d7dd85e88c1",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/off_775.jpg",
+      "bytes": 340151,
+      "sha256": "6d8d880c8af3a0b020780a26524abf6d2b7c2ff656b64f0debdc4e165399a8d8",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/off_842.jpg",
+      "bytes": 298334,
+      "sha256": "bf003300840b0c54db316e1031b77cae5d913417d4c55174a69b99137f96a10a",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/off_617.jpg",
+      "bytes": 437901,
+      "sha256": "72599002a5adf0d1b27f2534c9c1f41c61a31ac62a698966f9c7e830ab327424",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/on_617.jpg",
+      "bytes": 453685,
+      "sha256": "e86f634bdd2000faa9f94a5f1a7e20e56dfcd8801cd6e267e31bf89bd4d7e8a1",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/on_525.jpg",
+      "bytes": 392138,
+      "sha256": "dcb63b21547bfad8ce3d29bb1bea7babf0528cf3e09fc741798a39ac543752d8",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/on_842.jpg",
+      "bytes": 304666,
+      "sha256": "f60c9d237b0df35c946b7c6398cdeda3347df5094a8be0bf8405a9cf3ec076e8",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/on_775.jpg",
+      "bytes": 340923,
+      "sha256": "c42b017f3d8aa63eb4d9187a8c8487be1b4b2479db22f0b07100206fde0ba6a9",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/on_576.jpg",
+      "bytes": 441168,
+      "sha256": "4fffc46df69881442c6c37132eb1a5af77333a23a4e15ccac4e4d7dd55fddcd1",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/diesel_exhaust_valve_on.jpg",
+      "bytes": 281512,
+      "sha256": "cd6b2ac9693f9fe7a7d4159794c1b876bc55f002d651391685cc3ada4ba3b273",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/diesel_piston_on.jpg",
+      "bytes": 306355,
+      "sha256": "b73ddd1c1d5c415adf3264f22a04f6f1f089dd64e466d6ce9c2d4d164e24d7fe",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/diesel_crankshaft_on.jpg",
+      "bytes": 295892,
+      "sha256": "18144e33045e6b3d64b7b46e5b206fd090477ff3f682742ee36b85b3c8ae1761",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/diesel_piston_off.jpg",
+      "bytes": 305964,
+      "sha256": "4779dbf28a93c90c212b6fe77a573a76dbed3260ef9fab24a641da3e5b7ea781",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/diesel_crankshaft_off.jpg",
+      "bytes": 291430,
+      "sha256": "0e1f8c3c6352051759cdbbe851382ed30d373df3c88a8c1e3c9549c8134e0657",
+      "kind": "external_media"
+    },
+    {
+      "version": "v61",
+      "archive": "V6.1_Narrative_Highlight_Production_Addon.zip",
+      "member": "benchmark_v61/diesel_exhaust_valve_off.jpg",
+      "bytes": 280859,
+      "sha256": "0119b215dac3cc659092e8efb5160f106e50d04ddebb00a1c00f6b8b82303683",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/off_525.jpg",
+      "bytes": 387594,
+      "sha256": "620d68a7eb076ea479381db5e21443f591ddae211c4dea90e364e5e0e75c6b00",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/off_617.jpg",
+      "bytes": 437901,
+      "sha256": "72599002a5adf0d1b27f2534c9c1f41c61a31ac62a698966f9c7e830ab327424",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/off_775.jpg",
+      "bytes": 340204,
+      "sha256": "4bb1d334a124a239862790314c563a0613ce394b47255b23a44d85d73bdc9296",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/v61_525.jpg",
+      "bytes": 392138,
+      "sha256": "dcb63b21547bfad8ce3d29bb1bea7babf0528cf3e09fc741798a39ac543752d8",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/v61_576.jpg",
+      "bytes": 441207,
+      "sha256": "883f55c04610d23397d8f6405822b6e89a9eb10bfd260c87822694a4c17c4ed0",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/v61_617.jpg",
+      "bytes": 453685,
+      "sha256": "e86f634bdd2000faa9f94a5f1a7e20e56dfcd8801cd6e267e31bf89bd4d7e8a1",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/v61_775.jpg",
+      "bytes": 340943,
+      "sha256": "1d957f105668adbaff38578309d9a0c4b1fa5170f3aa5cadbe2e91246ae5fe43",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/v61_842.jpg",
+      "bytes": 304678,
+      "sha256": "96922df300bc4fb12e8a8a834e3af2f1fb31ecc9b9d74c5655febde37bd126af",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/v62_525.jpg",
+      "bytes": 369985,
+      "sha256": "5a38e155ac61e3e8134a662f7ff05f1e52beb8d587879c7187258238b2903232",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/v62_617.jpg",
+      "bytes": 429194,
+      "sha256": "6da2262d38557e5fd82266ad309ad0ec5d96d4993220fba90df78ff137802971",
+      "kind": "external_media"
+    },
+    {
+      "version": "v62",
+      "archive": "V6.2_High_Contrast_Production_Addon.zip",
+      "member": "benchmark_v62/v62_775.jpg",
+      "bytes": 310038,
+      "sha256": "fdeba4f3d4de84e8214871b0c2d4586d67ea3fc3e674733e9eb53eab8817707d",
+      "kind": "external_media"
+    },
+    {
+      "version": "v60",
+      "member": "V60_Gotthard_ElevenLabs.mp4",
+      "bytes": 52030699,
+      "sha256": "4cc2b314f8a57557167180e54822925691e11b7115d781c230ab28b3d1d7d40b",
+      "kind": "external_media_local_copy_not_verified_against_v60_manifest"
+    },
+    {
+      "version": "v60",
+      "member": "V60_Critical_Sequence.mp4",
+      "bytes": 17657361,
+      "sha256": "9e027b448c3b48f75da7972d770b85f41736a7445f25d27bb9bc75e46e1c4aa4",
+      "kind": "external_media_local_copy_not_verified_against_v60_manifest"
+    },
+    {
+      "version": "v60",
+      "member": "V60_Gotthard_Clean.mp4",
+      "bytes": 54079527,
+      "sha256": "1eb9b445330ab9e7bbd4d96d16307591a9e5d138b5ffdcc2235e44803fb68c98",
+      "kind": "external_media_local_copy_not_verified_against_v60_manifest"
+    }
+  ],
+  "note": "Not part of core. Original file hashes when provided; no fabricated release URLs. Full media may be obtained from prior archive or supplied separately. Missing media must be reported for relevant gate."
+}

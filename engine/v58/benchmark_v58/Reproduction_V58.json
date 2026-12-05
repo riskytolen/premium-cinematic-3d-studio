@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "samples": [
+    {
+      "frame": 22,
+      "psnr_db": 41.47108170826424,
+      "pass": true
+    },
+    {
+      "frame": 95,
+      "psnr_db": 43.89435639397621,
+      "pass": true
+    },
+    {
+      "frame": 157,
+      "psnr_db": 45.45523027215846,
+      "pass": true
+    }
+  ],
+  "threshold_db": 30,
+  "scope": "Same-scene reproduction versus JPEG only; not cross-theme visual parity"
+}

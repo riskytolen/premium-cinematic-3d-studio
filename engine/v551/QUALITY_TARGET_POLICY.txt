@@ -1,0 +1,2 @@
+ACTIVE: V5.5 | POLICY: V5.5.1
+Historical V5.5 QC is preserved unmodified for audit; its previous recommendation of V5.4.1 as floor is superseded. Technical reproduction verified in this revision; visual parity for each new production still requires G4 and G6. No claim of new graphics upgrade. All original benchmark sources and video retained byte-for-byte.

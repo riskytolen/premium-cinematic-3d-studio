@@ -1,0 +1,45 @@
+{
+  "cue_source": "manual demo timestamps, no narration",
+  "tests": [
+    {
+      "target": "piston",
+      "time": 4.2,
+      "changed_pixels": 94339,
+      "active": {
+        "piston": 1.0
+      },
+      "actor_count": 4,
+      "native": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "target": "crankshaft",
+      "time": 8.4,
+      "changed_pixels": 195626,
+      "active": {
+        "crankshaft": 1.0
+      },
+      "actor_count": 42,
+      "native": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "target": "exhaust_valve",
+      "time": 10.35,
+      "changed_pixels": 22966,
+      "active": {
+        "exhaust_valve": 1.0
+      },
+      "actor_count": 4,
+      "native": [
+        1080,
+        1920
+      ]
+    }
+  ],
+  "restore_exact": true
+}

@@ -1,9 +1,9 @@
 ---
 name: premium-cinematic-3d-studio
 description: Produce or revise cinematic 3D explainer videos, engineering cutaways, educational animations, and motion benchmarks using VTK, ElevenLabs, narrative-driven high-contrast object highlights, native Full HD rendering and verified benchmark quality gates. Use for requests to make, render, or improve 3D animation videos.
-compatibility: Requires Python 3.11+, VTK OpenGL offscreen rendering, NumPy, SciPy, Pillow, FFmpeg and FFprobe for production; access to the external benchmark archives and an authorized ElevenLabs workflow for narration.
+compatibility: Requires Python 3.11+, VTK OpenGL offscreen rendering, NumPy, SciPy, Pillow, FFmpeg and FFprobe for production; the integrated source library and relevant external motion benchmark media and an authorized ElevenLabs workflow for narration.
 metadata:
-  version: "6.2.1"
+  version: "6.2.2"
   production-policy: "6.2"
   active-motion-benchmark: "6.1"
 ---
@@ -18,11 +18,10 @@ metadata:
 - Active motion benchmark: V6.1 with V6.0 full production, V5.9 mechanics, V5.8 VFX, V5.7 cross-theme, V5.6 dam anchors. V6.2 is an additional still-pilot visual requirement, not a validated motion benchmark.
 
 ## 1. Preflight and benchmark lock
-1. Find the two archives in `assets/benchmark-lock.json` in the user-provided benchmark directory. Do not assume they are installed. See `references/library-guide.md`.
-2. Run `python scripts/benchmark.py verify --library /path/to/library`. Verify both archive hashes and nested manifests. If unavailable or mismatched, stop production certification with BLOCKED / REVIEW_REQUIRED; never silently downgrade.
-3. Extract verified references using `python scripts/benchmark.py extract --library /path/to/library --output /path/to/work/benchmarks`. Inspect actual source, videos, QC and reference frames. Keep originals immutable; copy source to a separate work directory.
-4. Run `python scripts/preflight.py`. Inspect renderer and dependencies; execute relevant reproduction checker from the library. A structural check is not a render test. Do not claim G0 passed until reproduction is performed.
-5. Read [G0–G6](references/06-06-v56-quality-gates.md) and [production integration](references/02-02-v60-production.md). Apply H0–H7 from the V6.2 contract for narrative output.
+1. Read [Integrated lightweight library](references/lightweight-library.md). Run `python scripts/verify_core.py` and inspect the resulting core lock. This verifies source and selected reference evidence, not motion quality.
+2. Run `python scripts/preflight.py`. Select applicable source from `engine/` and examine dependencies, reference frames and QC. Use the verified V6.1 archive's V6.0 source copy as a candidate, with its recorded provenance.
+3. Retrieve relevant full-motion/audio evidence listed in `benchmarks/external-media.json` from original archives or user-supplied media, if required by the gate. Use `scripts/benchmark.py verify --library PATH` for full original archive verification. If relevant evidence is missing, report BLOCKED or REVIEW_REQUIRED and do not silently waive a gate.
+4. Execute the relevant reproduction checker and smoke test. Work on a copy of source, not the reference library. Read [G0–G6](references/06-06-v56-quality-gates.md) and [production integration](references/02-02-v60-production.md). Apply H0–H7 from the V6.2 contract. Structural checks are not render tests.
 
 ## 2. Route the theme
 Run `python scripts/theme.py "USER THEME"` for advisory module suggestions. Human/agent reasoning can override the lexical route, especially mixed or unknown themes. Read only the relevant reference modules from `assets/source-index.json` and the list below, plus mandatory contract and gates.

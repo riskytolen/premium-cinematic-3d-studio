@@ -1,0 +1,279 @@
+{
+  "native": [
+    1080,
+    1920
+  ],
+  "frames": [
+    {
+      "frame": 0,
+      "phase": 0,
+      "crank_deg": 0.0,
+      "rod_length": 1.6500000000000001,
+      "piston_z": 3.12,
+      "chamber_height": 0.06499999999999995,
+      "sha256": "6fbdd8f00d1e91fcb80db90757d84ce8d04e8362d06424a080ed13e843580027"
+    },
+    {
+      "frame": 1,
+      "phase": 0,
+      "crank_deg": 4.0,
+      "rod_length": 1.6499999999999997,
+      "piston_z": 3.1179228025025156,
+      "chamber_height": 0.06707719749748442,
+      "sha256": "49f926a109628e4cb6295a7cf8019b168df9b38443c8cd2451cc39ba41180ed1"
+    },
+    {
+      "frame": 2,
+      "phase": 0,
+      "crank_deg": 8.0,
+      "rod_length": 1.6499999999999997,
+      "piston_z": 3.1117084451927264,
+      "chamber_height": 0.07329155480727367,
+      "sha256": "ced56bb97bc85b1d83be7554f6730918313931aad1f0f15a0991a12aacbdb32c"
+    },
+    {
+      "frame": 3,
+      "phase": 0,
+      "crank_deg": 12.0,
+      "rod_length": 1.6500000000000001,
+      "piston_z": 3.101408483612232,
+      "chamber_height": 0.08359151638776785,
+      "sha256": "5d1539daf4f3bb0b45deda49edcaef1ed13707ada57d026c9e2adc9323786762"
+    },
+    {
+      "frame": 4,
+      "phase": 0,
+      "crank_deg": 16.0,
+      "rod_length": 1.6500000000000001,
+      "piston_z": 3.087108341726278,
+      "chamber_height": 0.09789165827372193,
+      "sha256": "fdc7de01347314ab415e837f730e72b93b421082e50138ebb8c6d4d0a0f690ec"
+    },
+    {
+      "frame": 5,
+      "phase": 0,
+      "crank_deg": 20.0,
+      "rod_length": 1.6499999999999997,
+      "piston_z": 3.0689265524537586,
+      "chamber_height": 0.11607344754624149,
+      "sha256": "bb25f641712fed363682c53221a276ce006a0a519ce975fdcfb6fe7ec3e1e92e"
+    },
+    {
+      "frame": 6,
+      "phase": 0,
+      "crank_deg": 24.0,
+      "rod_length": 1.6499999999999997,
+      "piston_z": 3.0470136818072158,
+      "chamber_height": 0.13798631819278429,
+      "sha256": "ddfea4005a1661080a83d91fc19f49858eaf219c68a8258cdac1b7801c8ad171"
+    },
+    {
+      "frame": 7,
+      "phase": 0,
+      "crank_deg": 28.0,
+      "rod_length": 1.65,
+      "piston_z": 3.021550925311186,
+      "chamber_height": 0.1634490746888142,
+      "sha256": "4b60a172362263e401fdeb4cc6d76f2c6f34cf00e7504876ce12702dcebcdb79"
+    },
+    {
+      "frame": 8,
+      "phase": 0,
+      "crank_deg": 32.0,
+      "rod_length": 1.65,
+      "piston_z": 2.992748364049358,
+      "chamber_height": 0.1922516359506421,
+      "sha256": "8071f60b986115065cb5288993f5041c874dbe95035d553054e97c0c7623beca"
+    },
+    {
+      "frame": 9,
+      "phase": 0,
+      "crank_deg": 36.0,
+      "rod_length": 1.6500000000000001,
+      "piston_z": 2.960842867975394,
+      "chamber_height": 0.22415713202460585,
+      "sha256": "93ef5470b8697eed6c3ecfafd3fcda62f99950a22e286ffc5d99935aa8ea8f1a"
+    },
+    {
+      "frame": 10,
+      "phase": 0,
+      "crank_deg": 40.0,
+      "rod_length": 1.6500000000000001,
+      "piston_z": 2.9260956365012163,
+      "chamber_height": 0.25890436349878376,
+      "sha256": "35c42b7c5106e5a00a5a54dc6f6bb6225b9b42789d83dedf20ad2201bf2edd80"
+    },
+    {
+      "frame": 11,
+      "phase": 0,
+      "crank_deg": 44.0,
+      "rod_length": 1.65,
+      "piston_z": 2.888789371358293,
+      "chamber_height": 0.296210628641707,
+      "sha256": "dd0e4990f7cbd061b64ed3f0c18661356f204adaa6ca9ebdc15ce08d564df5d7"
+    },
+    {
+      "frame": 12,
+      "phase": 0,
+      "crank_deg": 48.0,
+      "rod_length": 1.65,
+      "piston_z": 2.8492250847760507,
+      "chamber_height": 0.3357749152239493,
+      "sha256": "e09b22be131ca17acaf359b35defc601d32a36af7a3e78a073c396efde9796bd"
+    },
+    {
+      "frame": 13,
+      "phase": 0,
+      "crank_deg": 52.0,
+      "rod_length": 1.6500000000000001,
+      "piston_z": 2.8077185574666492,
+      "chamber_height": 0.37728144253335083,
+      "sha256": "1735e72f5fc9ba2c7ff008c1e16c47b922c0049634d125e6c1abc876d072a5e4"
+    },
+    {
+      "frame": 14,
+      "phase": 0,
+      "crank_deg": 56.0,
+      "rod_length": 1.65,
+      "piston_z": 2.764596475824961,
+      "chamber_height": 0.42040352417503923,
+      "sha256": "c786372b5775af24aa9fbd016258a1187d6f2e64cf55bb5a53aa5a33af61cdd0"
+    },
+    {
+      "frame": 15,
+      "phase": 0,
+      "crank_deg": 59.99999999999999,
+      "rod_length": 1.6499999999999995,
+      "piston_z": 2.7201922958404836,
+      "chamber_height": 0.46480770415951644,
+      "sha256": "c1f7730efef901c0c873a9c599bb6766d27ca244bb01824b1240a52b32188218"
+    },
+    {
+      "frame": 16,
+      "phase": 0,
+      "crank_deg": 64.0,
+      "rod_length": 1.6499999999999997,
+      "piston_z": 2.674841901659626,
+      "chamber_height": 0.5101580983403742,
+      "sha256": "6ca457204ff091074d20c11daba40fc621a8bd37740c6bc445da0d77cd48e539"
+    },
+    {
+      "frame": 17,
+      "phase": 0,
+      "crank_deg": 68.0,
+      "rod_length": 1.65,
+      "piston_z": 2.6288791481283718,
+      "chamber_height": 0.5561208518716283,
+      "sha256": "8158d71372d8bd246bc7000e01313a5c510d99284486afdd26c01a4bbfc64cc5"
+    },
+    {
+      "frame": 18,
+      "phase": 0,
+      "crank_deg": 72.0,
+      "rod_length": 1.6499999999999997,
+      "piston_z": 2.5826313969964243,
+      "chamber_height": 0.6023686030035758,
+      "sha256": "c1aa8cca400beb01fdc4e9a5420efea933268c51fb24a7bc3e1b45cf6b6e0a46"
+    },
+    {
+      "frame": 19,
+      "phase": 0,
+      "crank_deg": 76.0,
+      "rod_length": 1.65,
+      "piston_z": 2.536415173324269,
+      "chamber_height": 0.648584826675731,
+      "sha256": "a33d1260ea0dcf36cfd3359e5a45fa8549dc3da194011d9e9e5ff26ded2dcb9b"
+    },
+    {
+      "frame": 20,
+      "phase": 0,
+      "crank_deg": 80.0,
+      "rod_length": 1.65,
+      "piston_z": 2.490532079363966,
+      "chamber_height": 0.694467920636034,
+      "sha256": "b2b44b46dbc510908239731647885ad1fc6ef5c2d9613c350e8caedbeec7d87f"
+    },
+    {
+      "frame": 21,
+      "phase": 0,
+      "crank_deg": 83.99999999999999,
+      "rod_length": 1.65,
+      "piston_z": 2.4452651053537307,
+      "chamber_height": 0.7397348946462694,
+      "sha256": "3f5ffd37631b4f48df44c5bed554381e9b06b1116d6f9fe529919505013aaf88"
+    },
+    {
+      "frame": 22,
+      "phase": 0,
+      "crank_deg": 88.0,
+      "rod_length": 1.6500000000000001,
+      "piston_z": 2.4008754685312406,
+      "chamber_height": 0.7841245314687595,
+      "sha256": "ba274baf20762207702ac991b6e23bb1d2ddebf280600e136c9c7efc0832ad1d"
+    },
+    {
+      "frame": 23,
+      "phase": 0,
+      "crank_deg": 92.00000000000001,
+      "rod_length": 1.6499999999999997,
+      "piston_z": 2.357600092620139,
+      "chamber_height": 0.8273999073798612,
+      "sha256": "e87a3d47e1b9e28dab149fa6fb391ca1210ea37507123757d79a24986320ae70"
+    },
+    {
+      "frame": 24,
+      "phase": 0,
+      "crank_deg": 96.0,
+      "rod_length": 1.65,
+      "piston_z": 2.3156498109018404,
+      "chamber_height": 0.8693501890981596,
+      "sha256": "c6d94a3dcc50f2b1f1a9f657e28b7260d74fa3652674dfff769974aa4577b203"
+    },
+    {
+      "frame": 25,
+      "phase": 0,
+      "crank_deg": 100.0,
+      "rod_length": 1.65,
+      "piston_z": 2.2752083390569724,
+      "chamber_height": 0.9097916609430277,
+      "sha256": "b22bc267e8676ccf65a453d9954e30f135a09f7c8e5ee343801d4c38d5ea0887"
+    },
+    {
+      "frame": 26,
+      "phase": 0,
+      "crank_deg": 104.0,
+      "rod_length": 1.65,
+      "piston_z": 2.236432022780681,
+      "chamber_height": 0.948567977219319,
+      "sha256": "f327ecf1778df4df979a87eced9d38bcd329ae13302fa60969b24df25f7077f4"
+    },
+    {
+      "frame": 27,
+      "phase": 0,
+      "crank_deg": 108.0,
+      "rod_length": 1.6499999999999997,
+      "piston_z": 2.1994503239714893,
+      "chamber_height": 0.9855496760285107,
+      "sha256": "d07cdefdb3ee16854327bbaef988334f9a72b038e692f0b457880e629ff08605"
+    },
+    {
+      "frame": 28,
+      "phase": 0,
+      "crank_deg": 112.0,
+      "rod_length": 1.6499999999999995,
+      "piston_z": 2.1643669722926404,
+      "chamber_height": 1.0206330277073596,
+      "sha256": "e90c1b669e6df51ddb24651166136d8e8af581134e38c507ef13e25f6a0b8a84"
+    },
+    {
+      "frame": 29,
+      "phase": 0,
+      "crank_deg": 116.00000000000001,
+      "rod_length": 1.6500000000000001,
+      "piston_z": 2.1312616796411703,
+      "chamber_height": 1.0537383203588297,
+      "sha256": "5f4d61eaa1d91f6fcb47acd0c9ee8259fcc2348af07551c36f100cb18d0ea6aa"
+    }
+  ],
+  "elapsed": 9.124379371998657
+}

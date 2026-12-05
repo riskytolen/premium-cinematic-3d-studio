@@ -1,0 +1,36 @@
+{
+  "camera_metrics": {
+    "V5.5": {
+      "max_position_step": 30.037143548096882,
+      "step_at_2s": 30.037143548096882,
+      "step_at_4s": 18.14477091231732,
+      "max_direction_step_deg": 8.627488886395781,
+      "direction_step_2s_deg": 7.529210411570667,
+      "direction_step_4s_deg": 8.627488886395781,
+      "max_fov_step_deg": 9.0,
+      "path_length": 108.9158133855278
+    },
+    "V5.6": {
+      "max_position_step": 0.919163573727057,
+      "step_at_2s": 0.7929301637704779,
+      "step_at_4s": 0.4064369927106262,
+      "max_direction_step_deg": 1.8291057008117284,
+      "direction_step_2s_deg": 0.05659359542087641,
+      "direction_step_4s_deg": 0.2126789755531315,
+      "max_fov_step_deg": 0.2140652978926738,
+      "path_length": 89.66999310744883
+    }
+  },
+  "native_capture": [
+    1080,
+    1920
+  ],
+  "frame_count": 180,
+  "unique_decoded_frames": 180,
+  "source_identical": {
+    "dam_base.py": true,
+    "dam_physics.py": true,
+    "dam_light.py": true
+  },
+  "render_encode_seconds": 102.62319922447205
+}

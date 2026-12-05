@@ -1,0 +1,36 @@
+{
+  "policy_version": "5.5.1",
+  "active_benchmark": "5.5",
+  "minimum_quality": "5.5",
+  "status": "required_reference_user_directive",
+  "historical_anti_regression": [
+    "5.4",
+    "5.4.1"
+  ],
+  "reference": {
+    "video": "benchmark_v55/V55_Dam_Benchmark.mp4",
+    "source": [
+      "benchmark_v55/dam_base.py",
+      "benchmark_v55/dam_physics.py",
+      "benchmark_v55/dam_light.py"
+    ],
+    "qc": "benchmark_v55/QC.txt",
+    "checker": "benchmark_v55/check_reference.py",
+    "frames": [
+      "benchmark_v55/frame_030.jpg",
+      "benchmark_v55/frame_090.jpg",
+      "benchmark_v55/frame_150.jpg"
+    ],
+    "comparison": "benchmark_v55/Comparison_V55.jpg",
+    "storyboard": "benchmark_v55/Storyboard_V55.jpg"
+  },
+  "render": {
+    "native_width": 1080,
+    "native_height": 1920,
+    "fps": 30,
+    "frames": 180
+  },
+  "promotion_rule": "Latest actual tested reference replaces active floor explicitly; retain earlier capabilities and record regressions. No promotion for policy-only versions, failed tests, or unverified assets.",
+  "fallback_rule": "No older benchmark as final acceptance target; alternatives require visual parity with active benchmark.",
+  "quality_status": "Reference designated as floor; universal parity and new theme visual approval not established."
+}

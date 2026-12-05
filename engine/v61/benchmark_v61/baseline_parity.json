@@ -1,0 +1,27 @@
+[
+  {
+    "frame": 525,
+    "psnr_db": 40.24999126421111,
+    "pixel_identical": false
+  },
+  {
+    "frame": 576,
+    "psnr_db": 41.27123867735268,
+    "pixel_identical": false
+  },
+  {
+    "frame": 617,
+    "psnr_db": 42.261368997591276,
+    "pixel_identical": false
+  },
+  {
+    "frame": 775,
+    "psnr_db": 40.04830689058309,
+    "pixel_identical": false
+  },
+  {
+    "frame": 842,
+    "psnr_db": 39.50989079917502,
+    "pixel_identical": false
+  }
+]

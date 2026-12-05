@@ -1,0 +1,1 @@
+ACTIVE BENCHMARK: V5.6. Read root manifest and prompt. Verify SHA256SUMS, run benchmark_v56/check_reference.py. Historical archive only supplies earlier modules and regression references; its manifest is not active. Never silently use an older quality target. Technical PASS is not visual certification.

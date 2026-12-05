@@ -1,0 +1,22 @@
+{
+  "samples": [
+    {
+      "frame": 567,
+      "psnr_db": 43.456353539241796,
+      "pass": true
+    },
+    {
+      "frame": 694,
+      "psnr_db": 43.593312280743255,
+      "pass": true
+    },
+    {
+      "frame": 820,
+      "psnr_db": 45.94762534877024,
+      "pass": true
+    }
+  ],
+  "seek_exact": true,
+  "technical_pass": true,
+  "scope": "identical scene reproduction against JPEG, not general visual quality"
+}

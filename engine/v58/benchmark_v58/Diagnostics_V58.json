@@ -1,0 +1,16 @@
+{
+  "seek_identical_intake": true,
+  "seek_identical_combustion": true,
+  "object_only_mean_abs_pixel_delta": 3.464316647376543,
+  "camera_only_mean_abs_pixel_delta": 33.292717656893004,
+  "vfx_ab_mean_abs_pixel_delta": 1.3887430877057614,
+  "volume_only_mean_abs_pixel_delta": 0.005431938014403292,
+  "volume_grid": [
+    48,
+    48,
+    56
+  ],
+  "backend": "vtkEGLRenderWindow",
+  "vtk_version": "9.6.2",
+  "source_sha256": "1517552531255505bea30d9e09b6dfb976a2793fac65f8024122d7f6fe986b32"
+}

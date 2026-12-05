@@ -1,0 +1,18 @@
+{
+  "camera_only": {
+    "frames": [
+      0,
+      25
+    ],
+    "mean_abs_rgb_delta": 5.9099209104938275,
+    "changed": true
+  },
+  "object_only": {
+    "frames": [
+      0,
+      5
+    ],
+    "mean_abs_rgb_delta": 1.5981468621399177,
+    "changed": true
+  }
+}

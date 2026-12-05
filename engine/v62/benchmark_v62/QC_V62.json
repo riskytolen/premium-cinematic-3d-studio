@@ -1,0 +1,121 @@
+{
+  "status": "STILL_PILOT / MOTION_VALIDATION_PENDING",
+  "benchmark_active": "6.1",
+  "policy_version": "6.2",
+  "scope": "five native A/B/C stills from V6.1 Gotthard; raw render difference in visible prop mask; no new motion clip",
+  "native_resolution": [
+    1080,
+    1920
+  ],
+  "prior_addon_hash_entries_verified": 62,
+  "samples": [
+    {
+      "frame": 525,
+      "target": "head",
+      "visible_pixels": 502334,
+      "palette": "hot_magenta",
+      "v61": {
+        "median_deltaE76": 26.293012619,
+        "p20_deltaE76": 20.72026062,
+        "pct_deltaE76_ge20": 81.985292654
+      },
+      "v62": {
+        "median_deltaE76": 83.064559937,
+        "p20_deltaE76": 75.298210144,
+        "pct_deltaE76_ge20": 100
+      },
+      "diagnostic_contrast_pass": true,
+      "baseline_restore_exact": true
+    },
+    {
+      "frame": 576,
+      "target": "disc",
+      "visible_pixels": 123967,
+      "palette": "neon_lime",
+      "v61": {
+        "median_deltaE76": 24.643932343,
+        "p20_deltaE76": 19.321710586,
+        "pct_deltaE76_ge20": 77.546443812
+      },
+      "v62": {
+        "median_deltaE76": 97.355194092,
+        "p20_deltaE76": 91.077484131,
+        "pct_deltaE76_ge20": 100
+      },
+      "diagnostic_contrast_pass": true,
+      "baseline_restore_exact": true
+    },
+    {
+      "frame": 617,
+      "target": "face",
+      "visible_pixels": 269499,
+      "palette": "neon_lime",
+      "v61": {
+        "median_deltaE76": 31.775701523,
+        "p20_deltaE76": 27.256982803,
+        "pct_deltaE76_ge20": 99.061963124
+      },
+      "v62": {
+        "median_deltaE76": 90.110816956,
+        "p20_deltaE76": 85.921394348,
+        "pct_deltaE76_ge20": 100
+      },
+      "diagnostic_contrast_pass": true,
+      "baseline_restore_exact": true
+    },
+    {
+      "frame": 775,
+      "target": "gripper",
+      "visible_pixels": 36661,
+      "palette": "hot_magenta",
+      "v61": {
+        "median_deltaE76": 23.041435242,
+        "p20_deltaE76": 18.185918808,
+        "pct_deltaE76_ge20": 56.179591391
+      },
+      "v62": {
+        "median_deltaE76": 90.856445313,
+        "p20_deltaE76": 85.356788635,
+        "pct_deltaE76_ge20": 100
+      },
+      "diagnostic_contrast_pass": true,
+      "baseline_restore_exact": true
+    },
+    {
+      "frame": 842,
+      "target": "thrust",
+      "visible_pixels": 287381,
+      "palette": "hot_magenta",
+      "v61": {
+        "median_deltaE76": 20.820272446,
+        "p20_deltaE76": 18.005844116,
+        "pct_deltaE76_ge20": 57.235516614
+      },
+      "v62": {
+        "median_deltaE76": 81.565254211,
+        "p20_deltaE76": 77.441421509,
+        "pct_deltaE76_ge20": 100
+      },
+      "diagnostic_contrast_pass": true,
+      "baseline_restore_exact": true
+    }
+  ],
+  "palette_locked": {
+    "head": "hot_magenta",
+    "disc": "neon_lime",
+    "face": "neon_lime",
+    "gripper": "hot_magenta",
+    "thrust": "hot_magenta"
+  },
+  "seek_exact": true,
+  "off_exact": true,
+  "baseline_exact_after_seek": true,
+  "visual_review": "High contrast visibly improved. Gripper partially cropped in inherited camera; color tint may alter material appearance. No human/mobile recognition test.",
+  "limitations": [
+    "V6.2 no newly rendered motion or audio test; actual V6.1 cue timings inherited",
+    "opaque ID mask; transparency/assembly-specific isolation not tested",
+    "outline and glow are screen-space, not physical emission",
+    "monolithic test timed out after five comparisons; exact seek/off run separately"
+  ],
+  "metric_note": "CIE76 baseline-to-output delta, not contrast ratio against background or standard perception score."
+}

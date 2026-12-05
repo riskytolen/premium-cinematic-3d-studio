@@ -1,0 +1,15 @@
+{
+  "theme": "product",
+  "start": 0,
+  "count": 30,
+  "native": [
+    1080,
+    1920
+  ],
+  "seek_exact": true,
+  "seconds_including_diagnostics_decode": 8.683670459000496,
+  "backend": "vtkEGLRenderWindow",
+  "ssao": true,
+  "ibl": true,
+  "sha256": "9df1b176453e6b2ff5b0c8341097e247705f34cbcd98d6d848ec359002ae4f2c"
+}

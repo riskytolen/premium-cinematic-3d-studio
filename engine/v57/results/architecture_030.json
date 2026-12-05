@@ -1,0 +1,15 @@
+{
+  "theme": "architecture",
+  "start": 30,
+  "count": 30,
+  "native": [
+    1080,
+    1920
+  ],
+  "seek_exact": true,
+  "seconds_including_diagnostics_decode": 11.958191234998594,
+  "backend": "vtkEGLRenderWindow",
+  "ssao": true,
+  "ibl": true,
+  "sha256": "ed6d632e15843dd375d972c8b2a889afb7e81d2b78ddbf4ab8ad55c20a95d6ed"
+}

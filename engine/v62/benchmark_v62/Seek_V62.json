@@ -1,0 +1,5 @@
+{
+  "seek_exact": true,
+  "off_exact": true,
+  "baseline_exact_after_seek": true
+}

@@ -1,0 +1,124 @@
+{
+  "version": "5.9",
+  "prior_benchmark": "5.8",
+  "native": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "duration": 12,
+  "frames": 360,
+  "unique_raw_frames": 360,
+  "render_encoding_seconds": 146.14,
+  "camera_keys": 12,
+  "max_camera_delta_per_frame": 0.1984314697232958,
+  "max_angle_delta_degrees": 0.9474450778619969,
+  "max_fov_delta_degrees": 0.11090789005741186,
+  "rod_length_max_error": 4.440892098500626e-16,
+  "prior_hash_check": {
+    "checked": 41,
+    "all_ok": true
+  },
+  "prior_reproduction": {
+    "status": "PASS",
+    "samples": [
+      {
+        "frame": 22,
+        "psnr_db": 41.47108170826424,
+        "pass": true
+      },
+      {
+        "frame": 95,
+        "psnr_db": 43.89435639397621,
+        "pass": true
+      },
+      {
+        "frame": 157,
+        "psnr_db": 45.45523027215846,
+        "pass": true
+      }
+    ],
+    "threshold_db": 30,
+    "scope": "Same-scene reproduction versus JPEG only; not cross-theme visual parity"
+  },
+  "new_tests": {
+    "samples": [
+      {
+        "frame": 21,
+        "psnr_db": 43.37947170532766,
+        "pass": true
+      },
+      {
+        "frame": 190,
+        "psnr_db": 41.57763236933646,
+        "pass": true
+      },
+      {
+        "frame": 252,
+        "psnr_db": 43.31328172039379,
+        "pass": true
+      }
+    ],
+    "seek_exact": true,
+    "object_only_mae": 6.152233600616455,
+    "camera_only_mae": 44.9227409362793,
+    "reveal_only_mae": 9.449861526489258,
+    "hidden_casing_at_exit_mae": 0.0,
+    "scope": "Pixel difference diagnoses motion only. Reproduction threshold 30 dB for same-scene JPEG, not visual parity. Exit comparison at same time with hidden actors enabled.",
+    "technical_pass": true
+  },
+  "source_hashes": {
+    "diesel58.py": "1517552531255505bea30d9e09b6dfb976a2793fac65f8024122d7f6fe986b32",
+    "motor_geometry.py": "59f1178f2f316703aea98debe25f1f59896c2e7ece8a2cd327130f9ae142555e",
+    "camera57.py": "201a73279cacedef523f33e79814c9faa2ee1c49c3d8d0f5e1698ebef48e99fb",
+    "director59.py": "e71a4f92894370581f67f6427c17903ad9de27fc0c9bd8934327b76625ec07e9",
+    "diesel59.py": "04cdbcdf2f66249f61c756eb41eaef84aa4398b85a07836f01f001fd7e24d449"
+  },
+  "files": {
+    "V59_Diesel_Benchmark.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1",
+          "nb_frames": "360"
+        }
+      ],
+      "format": {
+        "duration": "12.000000",
+        "size": "13852113"
+      }
+    },
+    "V59_Diesel_Phases.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1",
+          "nb_frames": "360"
+        }
+      ],
+      "format": {
+        "duration": "12.000000",
+        "size": "13323853"
+      }
+    }
+  },
+  "status": "TECHNICAL_PASS / VISUAL_REVIEW_REQUIRED",
+  "limitations": [
+    "Illustrative single-cylinder sectional model, not OEM CAD.",
+    "Moving cover is an instructional reveal, not physical machine operation.",
+    "Close-up crops nonessential surrounding parts.",
+    "Procedural gas particles and combustion volume, not thermodynamic CFD.",
+    "No ElevenLabs in visual benchmark; event captions only. No optical X-ray or camera inside cylinder, no motion blur.",
+    "Prior V5.7 suite retained, not fully rerendered this turn."
+  ]
+}

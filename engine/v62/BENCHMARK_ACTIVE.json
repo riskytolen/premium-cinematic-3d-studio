@@ -1,0 +1,14 @@
+{
+  "policy_version": "6.2",
+  "active_benchmark": "6.1",
+  "active_motion_reference": "prior/V6.1_Narrative_Highlight_Production_Addon.zip :: benchmark_v61/V61_Narrative_Highlight.mp4",
+  "candidate_status": "STILL_PILOT / MOTION_VALIDATION_PENDING",
+  "mandatory_additional_visual_reference": "benchmark_v62/Comparison_V62.jpg",
+  "prior_addon_sha256": "ceb6ec7c0775741717e98b31c22a3a1fcf37f817c3c551f49c082f10fd068365",
+  "required_separate_pack": "V6.0_Latest_Benchmark_Lock_Production_Pack.zip",
+  "required_separate_pack_sha256": "1b4b63d51645eb94be2544d53e205552624ed733e15492638783947ef34c2c5b",
+  "source": "benchmark_v62/highlight62.py",
+  "qc": "benchmark_v62/QC_V62.json",
+  "cue_map": "benchmark_v62/Highlight_Cues_V62.json",
+  "quality": "No speed-driven reductions; native Full HD; VTK OpenGL; OSPRay disabled"
+}
